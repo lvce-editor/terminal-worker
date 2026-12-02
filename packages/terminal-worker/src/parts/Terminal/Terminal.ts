@@ -59,10 +59,14 @@ export const create = async (
   // Only create reports a startup error. Commands waiting for that terminal have no process to act on.
   const session = {
     connection,
-    ready: ready.then(
-      (result) => (result?.attached === false ? undefined : connection.ready),
-      () => undefined,
-    ),
+    ready: (async () => {
+      try {
+        const result = await ready
+        return result?.attached === false ? undefined : connection.ready
+      } catch {
+        return undefined
+      }
+    })(),
   }
   sessions.set(id, session)
   try {

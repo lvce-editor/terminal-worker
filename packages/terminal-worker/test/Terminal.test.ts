@@ -154,13 +154,12 @@ test('only create reports a startup failure when resize, input and disposal over
   const write = Terminal.write(3914, 'ls\r')
   const dispose = Terminal.dispose(3914)
   const failure = new Error('Workspace changed while starting the terminal.')
-  const creationResult = expect(creation).rejects.toBe(failure)
-  const operationsResult = expect(Promise.all([resize, write, dispose])).resolves.toEqual([undefined, undefined, undefined])
-
   reject(failure)
 
-  await creationResult
-  await operationsResult
+  await Promise.all([
+    expect(creation).rejects.toBe(failure),
+    expect(Promise.all([resize, write, dispose])).resolves.toEqual([undefined, undefined, undefined]),
+  ])
   expect(terminalProcessSend).not.toHaveBeenCalled()
   expect(terminalProcessInvoke).toHaveBeenCalledTimes(1)
 })
