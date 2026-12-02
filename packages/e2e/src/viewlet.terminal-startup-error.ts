@@ -12,5 +12,10 @@ export const test: Test = async ({ Command, expect, FileSystem, Locator, Setting
   const terminal = Locator('.XtermTerminal')
   await expect(terminal).toBeVisible()
   await expect(terminal).toContainText('Create a new terminal to retry')
+  await Command.execute('Layout.hidePanel')
+  await Command.execute('Layout.showPanel', 'Terminals')
+  await expect(terminal).toBeVisible()
+  await expect(terminal).toContainText('Create a new terminal to retry')
   await expect(Locator('.TerminalTabs')).toBeVisible()
+  await expect(Locator('.Viewlet.Error')).toHaveCount(0)
 }

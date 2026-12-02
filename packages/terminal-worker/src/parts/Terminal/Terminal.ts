@@ -1,3 +1,4 @@
+import type { Rpc } from '@lvce-editor/rpc'
 import { RendererWorker } from '@lvce-editor/rpc-registry'
 import * as TerminalBackendType from '../TerminalBackendType/TerminalBackendType.ts'
 import * as TerminalMockBackend from '../TerminalMockBackend/TerminalMockBackend.ts'
@@ -6,7 +7,7 @@ import * as TerminalState from '../TerminalState/TerminalState.ts'
 import * as ToUint8Array from '../ToUint8Array/ToUint8Array.ts'
 
 const closing = new Set<number>()
-const sessions = new Map<number, { ready: Promise<unknown>; connection: ReturnType<typeof TerminalProcess.acquire> }>()
+const sessions = new Map<number, { ready: Promise<Rpc | undefined>; connection: ReturnType<typeof TerminalProcess.acquire> }>()
 
 const forwardData = async (id: number, data: unknown): Promise<void> => {
   const parsedData = ToUint8Array.toUint8Array(data)
@@ -55,7 +56,18 @@ export const create = async (
       ? rpc.invoke('Terminal.create', id, cwd, command, args, spawnOptions)
       : rpc.invoke('Terminal.create', id, cwd, command, args)
   })()
-  const session = { connection, ready }
+  // Only create reports a startup error. Commands waiting for that terminal have no process to act on.
+  const session = {
+    connection,
+    ready: (async () => {
+      try {
+        const result = await ready
+        return result?.attached === false ? undefined : connection.ready
+      } catch {
+        return undefined
+      }
+    })(),
+  }
   sessions.set(id, session)
   try {
     const result = await ready
@@ -100,9 +112,8 @@ export const write = async (id: number, data: string): Promise<void> => {
   }
   const session = sessions.get(id)
   if (!session) return
-  await session.ready
-  if (sessions.get(id) !== session) return
-  const rpc = await session.connection.ready
+  const rpc = await session.ready
+  if (!rpc || sessions.get(id) !== session) return
   rpc.send('Terminal.write', id, data)
 }
 
@@ -117,9 +128,8 @@ export const resize = async (id: number, columns: number, rows: number): Promise
   }
   const session = sessions.get(id)
   if (!session) return
-  await session.ready
-  if (sessions.get(id) !== session) return
-  const rpc = await session.connection.ready
+  const rpc = await session.ready
+  if (!rpc || sessions.get(id) !== session) return
   rpc.send('Terminal.resize', id, columns, rows)
 }
 
@@ -133,9 +143,8 @@ export const dispose = async (id: number): Promise<void> => {
   } else if (session) {
     closing.add(id)
     try {
-      await session.ready
-      const rpc = await session.connection.ready
-      await rpc.invoke('Terminal.dispose', id)
+      const rpc = await session.ready
+      await rpc?.invoke('Terminal.dispose', id)
     } finally {
       closing.delete(id)
       await session.connection.release()
