@@ -145,3 +145,22 @@ test('forwards child environment overrides for both new and persistent terminals
   })
   await Terminal.dispose(3913)
 })
+
+test('only create reports a startup failure when resize, input and disposal overlap startup', async () => {
+  const { promise, reject } = Promise.withResolvers()
+  terminalProcessInvoke.mockReturnValueOnce(promise)
+  const creation = Terminal.create(3914, '/work', 'bash', [])
+  const resize = Terminal.resize(3914, 120, 40)
+  const write = Terminal.write(3914, 'ls\r')
+  const dispose = Terminal.dispose(3914)
+  const failure = new Error('Workspace changed while starting the terminal.')
+  const creationResult = expect(creation).rejects.toBe(failure)
+  const operationsResult = expect(Promise.all([resize, write, dispose])).resolves.toEqual([undefined, undefined, undefined])
+
+  reject(failure)
+
+  await creationResult
+  await operationsResult
+  expect(terminalProcessSend).not.toHaveBeenCalled()
+  expect(terminalProcessInvoke).toHaveBeenCalledTimes(1)
+})
