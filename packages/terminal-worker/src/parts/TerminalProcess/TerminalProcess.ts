@@ -69,8 +69,7 @@ export const acquire = () => {
   const owner = {}
   connection.owners.add(owner)
   const release = async (): Promise<void> => {
-    if (!connection.owners.delete(owner)) return
-    if (connection.owners.size > 0) return
+    if (!connection.owners.delete(owner) || connection.owners.size > 0) return
     if (connections.current === connection) connections.current = undefined
     if (get() === connection.result.rpc) set(undefined)
     await connection.result.rpc?.dispose()

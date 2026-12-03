@@ -1,6 +1,6 @@
 import { expect, jest, test } from '@jest/globals'
 
-const invoke = jest.fn<(...args: any[]) => Promise<void>>()
+const invoke = jest.fn<(...args: unknown[]) => Promise<{ readonly attached: boolean } | undefined>>()
 const send = jest.fn()
 const release = jest.fn(async () => {})
 const rendererInvoke = jest.fn(async (..._args: unknown[]) => {})
@@ -36,7 +36,7 @@ test('failed terminal creation releases its reservation and removes state', asyn
 })
 
 test('persistent creation forwards the capability and restore-only flag', async () => {
-  invoke.mockResolvedValueOnce({ attached: true } as never)
+  invoke.mockResolvedValueOnce({ attached: true })
   const options = { restoreOnly: true, sessionToken: 'a'.repeat(64) }
   expect(await Terminal.create(203, '/', 'bash', [], options)).toEqual({ attached: true })
   expect(invoke).toHaveBeenLastCalledWith('Terminal.create', 203, '/', 'bash', [], options)
@@ -45,7 +45,7 @@ test('persistent creation forwards the capability and restore-only flag', async 
 
 test('expired restore releases its connection without spawning or keeping terminal state', async () => {
   release.mockClear()
-  invoke.mockResolvedValueOnce({ attached: false } as never)
+  invoke.mockResolvedValueOnce({ attached: false })
   expect(await Terminal.create(204, '/', 'bash', [], { restoreOnly: true, sessionToken: 'b'.repeat(64) })).toEqual({ attached: false })
   await Terminal.dispose(204)
   expect(release).toHaveBeenCalledTimes(1)
