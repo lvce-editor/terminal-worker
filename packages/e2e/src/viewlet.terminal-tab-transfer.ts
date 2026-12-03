@@ -2,9 +2,7 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-tab-transfer'
 
-export const test: Test = async (api) => {
-  const { Command, ComponentState, expect, KeyBoard, Locator, Settings } = api
-  const { DragAndDrop } = api as any
+export const test: Test = async ({ Command, ComponentState, DragAndDrop, expect, KeyBoard, Locator, Settings }) => {
   await Settings.update({ 'terminal.backend': 'mock', 'terminal.tabs.enabled': true })
   await Command.execute('Layout.showPanel', 'Terminals')
   const panelTerminal = Locator('.Terminals .XtermTerminal')
@@ -29,7 +27,13 @@ export const test: Test = async (api) => {
   }
 
   // The real pointer listener must prepare the terminal-only drag payload.
-  await Locator('.TerminalTab').dispatchEvent('pointerdown', { bubbles: true, button: 0 } as any)
+  const tab = Locator('.TerminalTab')
+  // The runner accepts a PointerEventInit object, while its declaration requires a string.
+  const dispatchPointerEvent = tab.dispatchEvent as unknown as (
+    type: 'pointerdown',
+    init: { readonly bubbles: boolean; readonly button: number },
+  ) => Promise<void>
+  await dispatchPointerEvent.call(tab, 'pointerdown', { bubbles: true, button: 0 })
   await DragAndDrop.shouldHaveDragData([payload])
   await Command.execute('Terminals.handleDragEnd')
   await expect(panelTerminal).toBeVisible()

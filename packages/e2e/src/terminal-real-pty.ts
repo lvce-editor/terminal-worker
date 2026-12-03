@@ -1,6 +1,6 @@
 import type { Test } from '@lvce-editor/test-with-playwright'
 
-export const name = 'viewlet.terminal-xterm-real-pty'
+export const name = 'terminal-real-pty'
 
 // The published server currently fails before the terminal mounts on Windows
 // while resolving a built-in extension file URL.
@@ -13,7 +13,7 @@ const runCommand = async (textArea, KeyBoard, command) => {
 
 export const test: Test = async ({ Command, expect, FileSystem, KeyBoard, Locator, Settings, Workspace }) => {
   const workspaceUri = await FileSystem.getTmpDir({ scheme: 'file' })
-  await Workspace.setPath(workspaceUri.slice('file://'.length))
+  await Workspace.setUri(workspaceUri)
   await Settings.update({
     'terminal.backend': 'real',
     'terminal.renderer': 'xterm',

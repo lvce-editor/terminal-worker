@@ -1,5 +1,8 @@
 import { PlatformType } from '@lvce-editor/constants'
 
+declare const PLATFORM: number | undefined
+declare const process: { readonly env: { readonly NODE_ENV?: string } } | undefined
+
 // TODO pass this as argument
 
 export const getPlatformFromWorkerName = (workerName: string) => {
@@ -9,10 +12,9 @@ export const getPlatformFromWorkerName = (workerName: string) => {
   return PlatformType.Remote
 }
 
-const getPlatform = () => {
-  // @ts-ignore
+// eslint-disable-next-line sonarjs/function-return-type -- Tests use the existing string sentinel alongside the numbered platform IDs.
+const getPlatform = (): number | 'test' => {
   if (typeof PLATFORM !== 'undefined') {
-    // @ts-ignore
     return PLATFORM
   }
   const workerName = (globalThis as typeof globalThis & { name?: string }).name
@@ -22,7 +24,6 @@ const getPlatform = () => {
       return workerPlatform
     }
   }
-  // @ts-ignore
   if (typeof process !== 'undefined' && process.env.NODE_ENV === 'test') {
     return 'test'
   }
