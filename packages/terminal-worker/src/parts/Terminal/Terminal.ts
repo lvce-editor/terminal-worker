@@ -6,12 +6,31 @@ import * as TerminalProcess from '../TerminalProcess/TerminalProcess.ts'
 import * as TerminalState from '../TerminalState/TerminalState.ts'
 import * as ToUint8Array from '../ToUint8Array/ToUint8Array.ts'
 
+interface Session {
+  readonly connection: ReturnType<typeof TerminalProcess.acquire>
+  readonly ready: Promise<Rpc | undefined>
+}
+
 const closing = new Set<number>()
-const sessions = new Map<number, { ready: Promise<Rpc | undefined>; connection: ReturnType<typeof TerminalProcess.acquire> }>()
+const sessions = new Map<number, Session>()
+
+const connectionLostMessage = '\r\n\u{1B}[31m[Terminal process connection lost. Create a new terminal to continue.]\u{1B}[0m\r\n'
 
 const forwardData = async (id: number, data: unknown): Promise<void> => {
   const parsedData = ToUint8Array.toUint8Array(data)
   await RendererWorker.invoke('Viewlet.send', id, 'handleData', parsedData)
+}
+
+// Writes the error into the terminal but keeps it visible: handleExit would dispose the viewlet and hide the message.
+const handleConnectionLost = async (id: number, session: Session): Promise<void> => {
+  if (sessions.get(id) !== session) return
+  sessions.delete(id)
+  TerminalState.remove(id)
+  try {
+    await forwardData(id, connectionLostMessage)
+  } catch {
+    // The renderer may already be gone; there is no terminal left to show the error in.
+  }
 }
 
 const forwardExit = async (id: number, data: unknown): Promise<void> => {
@@ -57,7 +76,7 @@ export const create = async (
       : rpc.invoke('Terminal.create', id, cwd, command, args)
   })()
   // Only create reports a startup error. Commands waiting for that terminal have no process to act on.
-  const session = {
+  const session: Session = {
     connection,
     ready: (async () => {
       try {
@@ -69,8 +88,15 @@ export const create = async (
     })(),
   }
   sessions.set(id, session)
+  // A lease holds one close listener. Reject a create still waiting on the dead RPC so it cannot hang.
+  const lost = new Promise<never>((_resolve, reject) => {
+    connection.onClose(() => {
+      void handleConnectionLost(id, session)
+      reject(new Error('Terminal connection lost'))
+    })
+  })
   try {
-    const result = await ready
+    const result = await Promise.race([ready, lost])
     if (result?.attached === false) {
       sessions.delete(id)
       TerminalState.remove(id)

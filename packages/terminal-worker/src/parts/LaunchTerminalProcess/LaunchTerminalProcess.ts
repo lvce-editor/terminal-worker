@@ -18,12 +18,14 @@ const doCreate = (onClose: () => void) => {
   return createWebSocketRpc({ ...options, onClose })
 }
 
-export const launchTerminalProcess = async () => {
+// onRpcClose runs only for a connection that finished launching; a close during launch fails the launch instead.
+export const launchTerminalProcess = async (onRpcClose?: (rpc: Rpc) => void) => {
   try {
     const connection: { closed: boolean; rpc?: Rpc } = { closed: false }
     const onClose = (): void => {
       connection.closed = true
       if (connection.rpc && get() === connection.rpc) set(undefined)
+      if (connection.rpc) onRpcClose?.(connection.rpc)
     }
     const rpc = await doCreate(onClose)
     connection.rpc = rpc

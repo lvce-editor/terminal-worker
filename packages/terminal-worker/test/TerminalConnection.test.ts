@@ -169,3 +169,48 @@ test('a delayed connection from the previous workspace cannot replace the new co
   expect(remoteRpc.dispose).not.toHaveBeenCalled()
   await remote.release()
 })
+
+test('an unexpected close notifies every lease on the connection', async () => {
+  const first = TerminalProcess.acquire()
+  const second = TerminalProcess.acquire()
+  await first.ready
+  const notified: string[] = []
+  first.onClose(() => {
+    notified.push('first')
+  })
+  second.onClose(() => {
+    notified.push('second')
+  })
+  sockets[0].dispatchEvent(new Event('close'))
+  expect(notified).toEqual(['first', 'second'])
+  await first.release()
+  await second.release()
+})
+
+test('an intentional release is silent even when disposing the RPC emits close', async () => {
+  createRpc.mockImplementationOnce(async () => ({
+    ...rpc(),
+    dispose: jest.fn(async () => {
+      sockets[0].dispatchEvent(new Event('close'))
+    }),
+  }))
+  const lease = TerminalProcess.acquire()
+  await lease.ready
+  let notified = false
+  lease.onClose(() => {
+    notified = true
+  })
+  await lease.release()
+  expect(notified).toBe(false)
+  expect(IpcState.get()).toBeUndefined()
+})
+
+test('a lease acquired after a close gets a fresh connection', async () => {
+  const lost = TerminalProcess.acquire()
+  const lostRpc = await lost.ready
+  sockets[0].dispatchEvent(new Event('close'))
+  const fresh = TerminalProcess.acquire()
+  expect(await fresh.ready).not.toBe(lostRpc)
+  await lost.release()
+  await fresh.release()
+})

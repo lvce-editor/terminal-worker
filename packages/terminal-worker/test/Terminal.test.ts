@@ -18,6 +18,7 @@ jest.unstable_mockModule('../src/parts/TerminalProcess/TerminalProcess.ts', () =
     acquire: () => {
       terminalProcessListen()
       return {
+        onClose: () => {},
         ready: Promise.resolve({ invoke: terminalProcessInvoke, send: terminalProcessSend }),
         release: async () => {},
       }
