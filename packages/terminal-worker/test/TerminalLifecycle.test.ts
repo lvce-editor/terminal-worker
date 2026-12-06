@@ -6,7 +6,7 @@ const release = jest.fn(async () => {})
 const rendererInvoke = jest.fn(async (..._args: unknown[]) => {})
 jest.unstable_mockModule('@lvce-editor/rpc-registry', () => ({ RendererWorker: { invoke: rendererInvoke } }))
 jest.unstable_mockModule('../src/parts/TerminalProcess/TerminalProcess.ts', () => ({
-  acquire: () => ({ ready: Promise.resolve({ invoke, send }), release }),
+  acquire: () => ({ onClose: () => {}, ready: Promise.resolve({ invoke, send }), release }),
 }))
 const Terminal = await import('../src/parts/Terminal/Terminal.ts')
 
