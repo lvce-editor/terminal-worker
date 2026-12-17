@@ -20,7 +20,7 @@ export const test: Test = async (api) => {
     await api.KeyBoard.press('Enter')
   }
 
-  await api.Command.execute('Layout.showPanel', 'Problems')
+  await api.Panel.open('Problems')
   await api.Locator('.PanelTab[name="Terminals"]').click()
   const terminals = api.Locator('.XtermTerminal')
   await api.expect(terminals).toHaveCount(1)
@@ -88,7 +88,7 @@ export const test: Test = async (api) => {
   await api.expect(api.Locator('.Panel')).toHaveCount(0)
   await api.expect(terminals).toHaveCount(0)
 
-  await api.Command.execute('Layout.showPanel', 'Terminals')
+  await api.Panel.open('Terminals')
   await api.expect(terminals).toHaveCount(1)
   await api.expect(terminals.locator('.xterm-helper-textarea')).toBeFocused()
   await runCommand('echo reopened-terminal')

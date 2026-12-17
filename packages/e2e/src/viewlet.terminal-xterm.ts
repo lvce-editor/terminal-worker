@@ -11,12 +11,12 @@ const runCommand = async (KeyBoard, command) => {
   await KeyBoard.press('Enter')
 }
 
-export const test = async ({ Command, expect, KeyBoard, Locator, Settings }) => {
+export const test = async ({ expect, KeyBoard, Locator, Panel, Settings }) => {
   await Settings.update({
     'terminal.backend': 'mock',
   })
 
-  await Command.execute('Layout.showPanel', 'Problems')
+  await Panel.open('Problems')
   const terminalsTab = Locator('.PanelTab[name="Terminals"]')
   await terminalsTab.click()
 

@@ -5,10 +5,10 @@ export const name = 'viewlet.terminal-links-preview'
 // Simple Browser requires Electron WebContentsView; the standard runner is browser-only.
 export const skip = 1
 
-export const test: Test = async ({ Command, expect, Locator, Settings }) => {
+export const test: Test = async ({ Command, expect, Locator, Panel, Settings }) => {
   await Settings.update({ 'terminal.backend': 'mock' })
   await Command.execute('Layout.hidePreview')
-  await Command.execute('Layout.showPanel', 'Terminals')
+  await Panel.open('Terminals')
 
   const terminal = Locator('.XtermTerminal')
   await expect(terminal).toBeVisible()

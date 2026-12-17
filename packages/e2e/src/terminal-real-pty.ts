@@ -11,7 +11,7 @@ const runCommand = async (textArea, KeyBoard, command) => {
   await KeyBoard.press('Enter')
 }
 
-export const test: Test = async ({ Command, expect, FileSystem, KeyBoard, Locator, Settings, Workspace }) => {
+export const test: Test = async ({ Command, expect, FileSystem, KeyBoard, Locator, Panel, Settings, Workspace }) => {
   const workspaceUri = await FileSystem.getTmpDir({ scheme: 'file' })
   await Workspace.setUri(workspaceUri)
   await Settings.update({
@@ -23,8 +23,8 @@ export const test: Test = async ({ Command, expect, FileSystem, KeyBoard, Locato
     throw new Error(`expected xterm renderer, received ${renderer}`)
   }
 
-  await Command.execute('Layout.showPanel', 'Terminals')
-  await Command.execute('Panel.selectIndex', 3)
+  await Panel.open('Terminals')
+  await Panel.selectIndex(3)
 
   const terminal = Locator('.XtermTerminal')
   const textArea = Locator('.XtermTerminal .xterm-helper-textarea')

@@ -2,12 +2,12 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-panel-persistence'
 
-export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings }) => {
+export const test: Test = async ({ expect, KeyBoard, Locator, Panel, Settings }) => {
   await Settings.update({
     'terminal.backend': 'mock',
   })
 
-  await Command.execute('Layout.showPanel', 'Terminals')
+  await Panel.open('Terminals')
   const terminal = Locator('.XtermTerminal')
   await expect(terminal).toBeVisible()
   await terminal.click()
@@ -23,10 +23,10 @@ export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings 
   await KeyBoard.press('Enter')
   await expect(terminal).toContainText('persistent-terminal.txt')
 
-  await Command.execute('Layout.hidePanel')
+  await Panel.hide()
   await expect(terminal).toHaveCount(0)
 
-  await Command.execute('Layout.showPanel', 'Terminals')
+  await Panel.open('Terminals')
   const reopenedTerminal = Locator('.XtermTerminal')
   await expect(reopenedTerminal).toBeVisible()
   await reopenedTerminal.click()
@@ -40,7 +40,7 @@ export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings 
   await KeyBoard.press('Enter')
   await expect(reopenedTerminal).toHaveCount(0)
 
-  await Command.execute('Layout.hidePanel')
-  await Command.execute('Layout.showPanel', 'Terminals')
+  await Panel.hide()
+  await Panel.open('Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
 }

@@ -2,9 +2,9 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-split-hierarchy'
 
-export const test: Test = async ({ Command, ComponentState, expect, Locator, Settings }) => {
+export const test: Test = async ({ Command, ComponentState, expect, Locator, Panel, Settings }) => {
   await Settings.update({ 'terminal.backend': 'mock', 'terminal.tabs.enabled': true })
-  await Command.execute('Layout.showPanel', 'Terminals')
+  await Panel.open('Terminals')
   const panes = Locator('.XtermTerminal')
   const rows = Locator('.TerminalTab')
   const selected = Locator('.TerminalTabSelected')
