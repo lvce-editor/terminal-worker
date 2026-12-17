@@ -2,9 +2,10 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-startup-error'
 
-export const test: Test = async ({ Command, expect, FileSystem, Locator, Panel, Settings, Workspace }) => {
+export const test: Test = async ({ Command, expect, FileSystem, Locator, Settings }) => {
   const directory = await FileSystem.getTmpDir({ scheme: 'file' })
-  await Workspace.setUri(directory)
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright has no typed Workspace.setUri
+  await Command.execute('Workspace.setUri', directory)
   await Settings.update({ 'terminal.backend': 'real' })
   await Panel.open('Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
