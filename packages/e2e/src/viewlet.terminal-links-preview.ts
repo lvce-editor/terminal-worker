@@ -8,6 +8,7 @@ export const skip = 1
 export const test: Test = async ({ Command, expect, Locator, Settings }) => {
   await Settings.update({ 'terminal.backend': 'mock' })
   await Command.execute('Layout.hidePreview')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
 
   const terminal = Locator('.XtermTerminal')

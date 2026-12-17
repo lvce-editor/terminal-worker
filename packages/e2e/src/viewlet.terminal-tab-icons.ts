@@ -13,6 +13,7 @@ export const test: Test = async ({ Command, expect, Locator, Settings }) => {
   await Settings.update({
     'terminal.backend': 'mock',
   })
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
   await Command.execute('Terminals.addTerminal')

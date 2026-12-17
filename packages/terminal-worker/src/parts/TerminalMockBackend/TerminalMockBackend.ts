@@ -8,7 +8,7 @@ interface MockTerminal {
 const prompt = '$ '
 
 const state = {
-  terminals: Object.create(null) as Record<number, MockTerminal>,
+  terminals: Object.create(null) as Record<number, MockTerminal | undefined>,
 }
 
 const createTerminal = (onData: (data: string) => Promise<void>, onExit: (data: unknown) => Promise<void>): MockTerminal => {

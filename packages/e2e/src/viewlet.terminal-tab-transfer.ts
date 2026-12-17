@@ -4,6 +4,7 @@ export const name = 'viewlet.terminal-tab-transfer'
 
 export const test: Test = async ({ Command, ComponentState, DragAndDrop, expect, KeyBoard, Locator, Settings }) => {
   await Settings.update({ 'terminal.backend': 'mock', 'terminal.tabs.enabled': true })
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
   const panelTerminal = Locator('.Terminals .XtermTerminal')
   await expect(panelTerminal).toBeVisible()
@@ -41,12 +42,15 @@ export const test: Test = async ({ Command, ComponentState, DragAndDrop, expect,
   await Command.execute('Layout.showSideBar', 'Explorer')
   const rejectedDrop = await DragAndDrop.createDropSessionFromDragData()
   const explorer = await ComponentState.getComponent('Explorer')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   const explorerState = await Command.execute('ComponentState.getState', explorer.uid)
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Explorer.handleDrop', explorerState.x + 10, explorerState.y + explorerState.height - 10, rejectedDrop)
   await expect(panelTerminal).toBeVisible()
   await expect(Locator('.MainTab')).toHaveCount(0)
   await Command.execute('Terminals.handleTabPointerDown', String(terminal.uid))
   const dropId = await DragAndDrop.createDropSessionFromDragData()
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Main.handleDrop', dropId)
   await expect(panelTerminal).toHaveCount(0)
   await expect(Locator('.TerminalTab')).toHaveCount(0)
@@ -80,14 +84,17 @@ export const test: Test = async ({ Command, ComponentState, DragAndDrop, expect,
   const splitTerminals = componentsAfterSplit.filter((component) => component.moduleId === 'Terminal2')
   const splitUid = Math.min(...splitTerminals.map((component) => component.uid))
   await Command.execute('Terminals.handleTabPointerDown', String(splitUid))
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Main.handleDrop', await DragAndDrop.createDropSessionFromDragData())
   await expect(Locator('.TerminalTab')).toHaveCount(2)
   await expect(panelTerminal).toHaveCount(1)
   await expect(mainTerminal).toHaveCount(1)
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.hideSideBar')
   await expect(mainTerminal).toBeVisible()
   await Command.execute('Layout.showSideBar', 'Explorer')
   await expect(mainTerminal).toBeVisible()
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Main.closeActiveEditor')
   await expect(mainTerminal).toHaveCount(0)
   await expect(Locator('.TerminalTab')).toHaveCount(2)

@@ -7,6 +7,7 @@ export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings 
     'terminal.backend': 'mock',
   })
 
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
   const terminal = Locator('.XtermTerminal')
   await expect(terminal).toBeVisible()
@@ -23,9 +24,11 @@ export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings 
   await KeyBoard.press('Enter')
   await expect(terminal).toContainText('persistent-terminal.txt')
 
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.hidePanel')
   await expect(terminal).toHaveCount(0)
 
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
   const reopenedTerminal = Locator('.XtermTerminal')
   await expect(reopenedTerminal).toBeVisible()
@@ -40,7 +43,9 @@ export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings 
   await KeyBoard.press('Enter')
   await expect(reopenedTerminal).toHaveCount(0)
 
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.hidePanel')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
 }
