@@ -89,7 +89,6 @@ export const acquire = () => {
       owners: new Set(),
       ready: (async () => {
         const rpc = await listen()
-        if (!rpc) throw new Error('Terminal connection closed')
         result.rpc = rpc
         onRpcClose(rpc, () => handleConnectionClosed(connection))
         return rpc

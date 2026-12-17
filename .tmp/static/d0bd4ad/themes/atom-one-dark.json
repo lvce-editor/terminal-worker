@@ -1,0 +1,239 @@
+{
+  "type": "dark",
+  "colors": {
+    "ActivityBarBackground": "#333842",
+    "ActivityBarForeground": "rgba(215, 218, 224, 0.4)",
+    "ActivityBarActiveForeground": "#D7DAE0",
+
+    "BadgeBackground": "rgb(82, 139, 255)",
+    "BadgeForeground": "rgb(215, 218, 224)",
+
+    "CompletionListBackground": "#21252b",
+    "CompletionListForeground": "#abb2bf",
+    "CompletionListBorder": "transparent",
+    "CompletionListItemActiveBackground": "#2c313a",
+    "CompletionListItemActiveForeground": "#d7dae0",
+
+    "ContextMenuBackground": "rgb(53, 59, 69)",
+
+    "EditorBackGround": "",
+    "EditorScrollBarBackground": "rgba(90, 99, 117, 0.5)",
+    "EditorCursorBackground": "#528bff",
+    "EditorSelectionBackground": "#3e4451",
+
+    "FocusOutline": "#528bff",
+    "FocusBorder": "#528bff",
+
+    "HighlightDeletedBackground": "rgba(255, 0, 0, 0.2)",
+    "HighlightInsertedBackground": "rgba(0, 128, 155, 0.2)",
+
+    "InputBackground": "#1B1D23",
+    "InputBoxBackground": "#1b1d23",
+
+    "ListActiveSelectionBackground": "#2C313A",
+    "ListActiveSelectionForeground": "",
+    "ListHoverBackground": "#2C313A66",
+    "ListHoverForeground": "",
+    "ListInactiveSelectionBackground": "",
+    "ListForeground": "rgb(204, 204, 204)",
+
+    "MainBackground": "#282C34",
+
+    "MenuBackground": "rgb(53, 59, 69)",
+    "MenuItemHoverBackground": "rgb(44, 49, 58)",
+
+    "PanelBackground": "rgb(40, 44, 52)",
+    "PanelBorderTopColor": "",
+    "PanelTabActiveForeground": "rgb(231, 231, 231)",
+    "PanelTabForeground": "rgba(231, 231, 231, 0.6)",
+    "PanelBorderTopColor": "rgba(128, 128, 128, 0.35)",
+
+    "QuickPickBackground": "rgb(33, 37, 43)",
+
+    "SideBarBackground": "#21252B",
+
+    "SplitButtonBackground": "#4d78cc",
+    "SplitButtonHoverBackground": "#6087cf",
+
+    "StatusBarBackground": "#21252B",
+    "StatusBarBorderTopColor": "transparent",
+
+    "TabForeground": "rgba(157, 165, 180, 0.6)",
+    "TabActiveForeground": "#d7dae0",
+    "TabActiveBackground": "#282c34",
+    "TabBackground": "#21252b",
+
+    "TabsBackground": "#21252b",
+
+    "TitleBarBackground": "#21252B",
+    "TitleBarBorderBottomColor": "",
+    "TitleBarForeground": "rgb(157, 165, 180)",
+    "TitleBarForegroundActive": "rgb(157, 165, 180)",
+    "TitleBarButtonCloseHoverForeground": "#fff",
+
+    "TreeItemHoverBackground": "rgba(44, 49, 58, 0.4)",
+    "TreeItemActiveBackground": "#2c313a",
+
+    "WidgetBackground": "#21252b",
+
+    "WorkbenchForeground": "#cccccc"
+  },
+  "tokenColors": [
+    {
+      "name": "TagName",
+      "foreground": "#E06C75"
+    },
+    {
+      "name": "PunctuationTag",
+      "foreground": "#ABB2BF"
+    },
+    {
+      "name": "AttributeName",
+      "foreground": "#D19A66"
+    },
+    {
+      "name": "String",
+      "foreground": "#98C379"
+    },
+    {
+      "name": "JsonPropertyValueString",
+      "foreground": "#98C379"
+    },
+    {
+      "name": "PunctuationString",
+      "foreground": "#98C379"
+    },
+    {
+      "name": "CssSelector",
+      "foreground": "#E06C75"
+    },
+    {
+      "name": "CssSelectorId",
+      "foreground": "#61AFEF"
+    },
+    {
+      "name": "CssAtRule",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "CssPropertyName",
+      "foreground": "#ABB2BF"
+    },
+    {
+      "name": "CssPropertyValue",
+      "foreground": "#D19A66"
+    },
+    {
+      "name": "Punctuation",
+      "foreground": "#ABB2BF"
+    },
+    {
+      "name": "Keyword",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "KeywordOperator",
+      "foreground": "#56B6C2"
+    },
+    {
+      "name": "Numeric",
+      "foreground": "#D19A66"
+    },
+    {
+      "name": "Comment",
+      "foreground": "#5C6370"
+    },
+    {
+      "name": "VariableName",
+      "foreground": "#ABB2BF"
+    },
+    {
+      "name": "JsonPropertyName",
+      "foreground": "#E06C75"
+    },
+    {
+      "name": "LanguageConstant",
+      "foreground": "#D19A66"
+    },
+    {
+      "name": "KeywordImport",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "Macro",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "Heading",
+      "foreground": "#e06c75"
+    },
+    {
+      "name": "KeywordNew",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "KeywordReturn",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "Text",
+      "foreground": "#ABB2BF"
+    },
+    {
+      "name": "PropertyName",
+      "foreground": "#E06C75"
+    },
+    {
+      "name": "YamlPropertyName",
+      "foreground": "#E06C75"
+    },
+    {
+      "name": "YamlPropertyValueString",
+      "foreground": "#98C379"
+    },
+    {
+      "name": "Function",
+      "foreground": "#61AFEF"
+    },
+    {
+      "name": "KeywordControl",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "KeywordThis",
+      "foreground": "#E06C75"
+    },
+    {
+      "name": "KeywordFunction",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "MarkdownLinkName",
+      "foreground": "#61AFEF"
+    },
+    {
+      "name": "MarkdownLinkUrl",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "MarkdownString",
+      "foreground": "#ABB2BF"
+    },
+    {
+      "name": "KeywordModifier",
+      "foreground": "#C678DD"
+    },
+    {
+      "name": "Class",
+      "foreground": "#E5C07B"
+    },
+    {
+      "name": "CssPseudoSelector",
+      "foreground": "#D19A66"
+    },
+    {
+      "name": "CssSelectorClass",
+      "foreground": "#D19A66"
+    }
+  ]
+}

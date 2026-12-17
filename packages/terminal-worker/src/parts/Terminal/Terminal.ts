@@ -14,7 +14,8 @@ interface Session {
 const closing = new Set<number>()
 const sessions = new Map<number, Session>()
 
-const connectionLostMessage = '\r\n\u{1B}[31m[Terminal process connection lost. Create a new terminal to continue.]\u{1B}[0m\r\n'
+const escape = '\u{1B}'
+const connectionLostMessage = `\r\n${escape}[31m[Terminal process connection lost. Create a new terminal to continue.]${escape}[0m\r\n`
 
 const forwardData = async (id: number, data: unknown): Promise<void> => {
   const parsedData = ToUint8Array.toUint8Array(data)
@@ -81,10 +82,13 @@ export const create = async (
     ready: (async () => {
       try {
         const result = await ready
-        return result?.attached === false ? undefined : connection.ready
+        if (result?.attached === false) {
+          return undefined
+        }
       } catch {
         return undefined
       }
+      return connection.ready
     })(),
   }
   sessions.set(id, session)

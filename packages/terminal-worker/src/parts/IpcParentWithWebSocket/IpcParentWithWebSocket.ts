@@ -4,37 +4,49 @@ import * as Assert from '../Assert/Assert.ts'
 import * as CommandMapRef from '../CommandMapRef/CommandMapRef.ts'
 import { createElectronRpc } from '../IpcParentWithElectron/IpcParentWithElectron.ts'
 
-export const createWebSocketRpc = async ({ onClose, type }: { type: string; onClose?: () => void }) => {
-  Assert.string(type)
+interface WebSocketConnection {
+  readonly protocols: string[]
+  readonly type?: string
+  readonly url: string
+}
+
+const isWebSocketCapabilityMissing = (error: unknown): boolean => {
+  return (
+    error instanceof Error &&
+    (error.message.includes('WebSocketCapability.create') || error.message.includes('module WebSocketCapability not found')) &&
+    /command not found|not found/i.test(error.message)
+  )
+}
+
+// Returns undefined when the renderer worker has no WebSocketCapability, so callers fall back to WebSocketRpcParent2.
+const getWebSocketConnection = async (type: string): Promise<WebSocketConnection | undefined> => {
   try {
-    const connection = (await RendererWorker.invoke('WebSocketCapability.create', type)) as {
-      readonly type?: string
-      readonly protocols: string[]
-      readonly url: string
-    }
-    if (connection.type === 'message-port') {
-      return createElectronRpc({ initialCommand: 'HandleMessagePortForTerminalProcess.handleMessagePortForTerminalProcess', onClose })
-    }
-    const { protocols, url } = connection
-    const webSocket = new WebSocket(url, protocols)
-    if (onClose) webSocket.addEventListener('close', onClose, { once: true })
-    return WebSocketRpcParent.create({
-      commandMap: CommandMapRef.commandMapRef,
-      webSocket,
-    })
+    return (await RendererWorker.invoke('WebSocketCapability.create', type)) as WebSocketConnection
   } catch (error) {
-    if (
-      !(
-        error instanceof Error &&
-        (error.message.includes('WebSocketCapability.create') || error.message.includes('module WebSocketCapability not found')) &&
-        /command not found|not found/i.test(error.message)
-      )
-    ) {
+    if (!isWebSocketCapabilityMissing(error)) {
       throw error
     }
+    return undefined
   }
-  return WebSocketRpcParent2.create({
+}
+
+export const createWebSocketRpc = async ({ onClose, type }: { type: string; onClose?: () => void }) => {
+  Assert.string(type)
+  const connection = await getWebSocketConnection(type)
+  if (!connection) {
+    return WebSocketRpcParent2.create({
+      commandMap: CommandMapRef.commandMapRef,
+      type,
+    })
+  }
+  if (connection.type === 'message-port') {
+    return createElectronRpc({ initialCommand: 'HandleMessagePortForTerminalProcess.handleMessagePortForTerminalProcess', onClose })
+  }
+  const { protocols, url } = connection
+  const webSocket = new WebSocket(url, protocols)
+  if (onClose) webSocket.addEventListener('close', onClose, { once: true })
+  return WebSocketRpcParent.create({
     commandMap: CommandMapRef.commandMapRef,
-    type,
+    webSocket,
   })
 }

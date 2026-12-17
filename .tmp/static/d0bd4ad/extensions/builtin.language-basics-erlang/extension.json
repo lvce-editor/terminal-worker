@@ -1,0 +1,21 @@
+{
+  "id": "builtin.language-basics-erlang",
+  "name": "Language Basics Erlang",
+  "description": "Provides syntax highlighting and bracket matching in Erlang files.",
+  "languages": [
+    {
+      "id": "erlang",
+      "extensions": [
+        ".erl"
+      ],
+      "tokenize": "src/tokenizeErlang.js",
+      "configuration": "languageConfiguration.json"
+    }
+  ],
+  "repository": "https://github.com/lvce-editor/language-basics-erlang",
+  "version": "0.0.3",
+  "lastUpdated": 1786653758,
+  "created": "2023-07-05",
+  "disabled": false,
+  "outputChannels": []
+}

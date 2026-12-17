@@ -1,0 +1,209 @@
+{
+  "type": "dark",
+  "colors": {
+    "ActivityBarBackground": "#282C3D",
+    "ActivityBarActiveForeground": "#eeffff",
+    "ActivityBarForeground": "rgba(238, 255, 255, 0.4)",
+
+    "BadgeBackground": "#7e57c2",
+    "BadgeForeground": "#ffffff",
+
+    "CompletionListBackground": "#2c3043",
+    "CompletionListForeground": "#bfc7d5",
+    "CompletionListItemActiveBackground": "#7e57c2",
+    "CompletionListItemHoverBackground": "rgba(0, 0, 0, 0.1)",
+    "CompletionListBorder": "#2b2f40",
+
+    "ContextMenuBackground": "rgb(41, 45, 62)",
+    "ContextMenuForeground": "rgba(255, 255, 255, 0.8)",
+
+    "EditorBackground": "",
+    "EditorScrollBarBackground": "rgba(105, 76, 164, 0.4)",
+    "EditorCursorBackground": "#7e57c2",
+    "EditorSelectionBackground": "rgba(117, 128, 184, 0.31)",
+
+    "ExtensionListItemActive": "#7e57c2",
+
+    "FocusOutline": "",
+
+    "InputBoxForeground": "rgba(255, 255, 255, 0.8)",
+
+    "ListActiveSelectionBackground": "#7e57c2",
+    "ListActiveSelectionForeground": "",
+    "ListHoverBackground": "#0000001a",
+    "ListHoverForeground": "",
+    "ListInactiveSelectionBackground": "",
+    "ListForeground": "rgb(255, 255, 255)",
+
+    "MainBackground": "#292D3E",
+
+    "MenuBackground": "rgb(41, 45, 62)",
+    "MenuItemHoverBackground": "rgb(126, 87, 194)",
+
+    "PanelBackground": "#292D3E",
+    "PanelBorderTopColor": "#282B3C",
+
+    "QuickPickBackground": "rgb(49, 54, 74)",
+
+    "SideBarBackground": "#292D3E",
+    "SideBarBorder": "#282B3C",
+
+    "StatusBarBackground": "#282C3D",
+    "StatusBarForeground": "",
+    "StatusBarBorderTopColor": "",
+
+    "TabActiveBackground": "rgb(41, 45, 62)",
+    "TabActiveForeground": "rgb(238, 255, 255)",
+    "TabForeground": "rgb(146, 154, 201)",
+    "TabInactiveBackground": "",
+
+    "TabsBackground": "rgb(49, 54, 74)",
+
+    "TitleBarBackground": "#292d3e",
+    "TitleBarBorderBottomColor": "",
+    "TitleBarColor": "",
+    "TitleBarColorInactive": "rgba(204, 204, 204, 0.6)"
+  },
+  "tokenColors": [
+    {
+      "name": "CssSelector",
+      "foreground": ""
+    },
+    {
+      "name": "CssPropertyName",
+      "foreground": ""
+    },
+    {
+      "name": "CssPropertyValue",
+      "foreground": ""
+    },
+    {
+      "name": "TagName",
+      "foreground": ""
+    },
+    {
+      "name": "PunctuationTag",
+      "foreground": ""
+    },
+    {
+      "name": "AttributeName",
+      "foreground": ""
+    },
+    {
+      "name": "String",
+      "foreground": "#c3e88d"
+    },
+    {
+      "name": "PunctuationString",
+      "foreground": ""
+    },
+    {
+      "name": "JsonPropertyName",
+      "foreground": "#c3e88d"
+    },
+    {
+      "name": "JsonPropertyValueString",
+      "foreground": "#80cbc4"
+    },
+    {
+      "name": "Keyword",
+      "foreground": "#C792EA"
+    },
+    {
+      "name": "LanguageConstant",
+      "foreground": "#FF5874"
+    },
+    {
+      "name": "VariableName",
+      "foreground": "#82AAFF"
+    },
+    {
+      "name": "KeywordImport",
+      "foreground": "#C792EA"
+    },
+    {
+      "name": "Macro",
+      "foreground": "#C792EA"
+    },
+    {
+      "name": "Comment",
+      "foreground": "#697098"
+    },
+    {
+      "name": "Numeric",
+      "foreground": "#f78c6c"
+    },
+    {
+      "name": "TagName",
+      "foreground": "#ff5572"
+    },
+    {
+      "name": "AttributeName",
+      "foreground": "#ffcb6b"
+    },
+    {
+      "name": "Heading",
+      "foreground": "#82b1ff"
+    },
+    {
+      "name": "CssPropertyName",
+      "foreground": "#80cbc4"
+    },
+    {
+      "name": "CssSelector",
+      "foreground": "#ff5572"
+    },
+    {
+      "name": "Query",
+      "foreground": "#c792ea"
+    },
+    {
+      "name": "KeywordReturn",
+      "foreground": "#C792EA"
+    },
+    {
+      "name": "Text",
+      "foreground": "#bfc7d5"
+    },
+    {
+      "name": "YamlPropertyName",
+      "foreground": "#89DDFF"
+    },
+    {
+      "name": "YamlPropertyValueString",
+      "foreground": "#BFC7D5"
+    },
+    {
+      "name": "Function",
+      "foreground": "#82AAFF"
+    },
+    {
+      "name": "KeywordThis",
+      "foreground": "#FF5370"
+    },
+    {
+      "name": "KeywordNew",
+      "foreground": "#C792EA"
+    },
+    {
+      "name": "KeywordControl",
+      "foreground": "#89DDFF"
+    },
+    {
+      "name": "KeywordReturn",
+      "foreground": "#89DDFF"
+    },
+    {
+      "name": "KeywordOperator",
+      "foreground": "#89DDFF"
+    },
+    {
+      "name": "KeywordFunction",
+      "foreground": "#C792EA"
+    },
+    {
+      "name": "Regex",
+      "foreground": "#80CBC4"
+    }
+  ]
+}

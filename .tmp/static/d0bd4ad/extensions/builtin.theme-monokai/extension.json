@@ -1,0 +1,17 @@
+{
+  "id": "builtin.theme-monokai",
+  "name": "Monokai Theme",
+  "colorThemes": [
+    {
+      "id": "monokai",
+      "label": "Monokai",
+      "path": "color-theme.json"
+    }
+  ],
+  "repository": "https://github.com/lvce-editor/theme-monokai",
+  "version": "0.17.0",
+  "lastUpdated": 1789238990,
+  "created": "2022-06-16",
+  "disabled": false,
+  "outputChannels": []
+}
