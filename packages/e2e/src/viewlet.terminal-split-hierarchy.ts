@@ -2,9 +2,10 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-split-hierarchy'
 
-export const test: Test = async ({ Command, ComponentState, expect, Locator, Panel, Settings }) => {
+export const test: Test = async ({ Command, ComponentState, expect, Locator, Settings }) => {
   await Settings.update({ 'terminal.backend': 'mock', 'terminal.tabs.enabled': true })
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   const panes = Locator('.XtermTerminal')
   const rows = Locator('.TerminalTab')
   const selected = Locator('.TerminalTabSelected')

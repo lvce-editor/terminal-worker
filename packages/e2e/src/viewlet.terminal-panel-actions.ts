@@ -20,7 +20,8 @@ export const test: Test = async (api) => {
     await api.KeyBoard.press('Enter')
   }
 
-  await api.Panel.open('Problems')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await api.Command.execute('Layout.showPanel', 'Problems')
   await api.Locator('.PanelTab[name="Terminals"]').click()
   const terminals = api.Locator('.XtermTerminal')
   await api.expect(terminals).toHaveCount(1)
@@ -88,7 +89,8 @@ export const test: Test = async (api) => {
   await api.expect(api.Locator('.Panel')).toHaveCount(0)
   await api.expect(terminals).toHaveCount(0)
 
-  await api.Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await api.Command.execute('Layout.showPanel', 'Terminals')
   await api.expect(terminals).toHaveCount(1)
   await api.expect(terminals.locator('.xterm-helper-textarea')).toBeFocused()
   await runCommand('echo reopened-terminal')

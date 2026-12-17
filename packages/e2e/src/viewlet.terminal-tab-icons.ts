@@ -2,7 +2,7 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-tab-icons'
 
-export const test: Test = async ({ Command, expect, Locator, Panel, Settings }) => {
+export const test: Test = async ({ Command, expect, Locator, Settings }) => {
   let shellName = 'bash'
   if (navigator.userAgent.includes('Windows')) {
     shellName = 'powershell'
@@ -13,7 +13,8 @@ export const test: Test = async ({ Command, expect, Locator, Panel, Settings }) 
   await Settings.update({
     'terminal.backend': 'mock',
   })
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
   await Command.execute('Terminals.addTerminal')
   await expect(Locator('.TerminalTab')).toHaveCount(2)

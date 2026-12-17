@@ -4,17 +4,20 @@ export const name = 'viewlet.terminal-startup-error'
 
 export const test: Test = async ({ Command, expect, FileSystem, Locator, Settings }) => {
   const directory = await FileSystem.getTmpDir({ scheme: 'file' })
-  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright has no typed Workspace.setUri
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Workspace.setUri', directory)
   await Settings.update({ 'terminal.backend': 'real' })
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
   await Command.execute('Terminals.addTerminal', `${directory}/missing-working-directory`)
   const terminal = Locator('.XtermTerminal')
   await expect(terminal).toBeVisible()
   await expect(terminal).toContainText('Create a new terminal to retry')
-  await Panel.hide()
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.hidePanel')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   await expect(terminal).toBeVisible()
   await expect(terminal).toContainText('Create a new terminal to retry')
   await expect(Locator('.TerminalTabs')).toBeVisible()

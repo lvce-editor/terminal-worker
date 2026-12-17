@@ -2,12 +2,13 @@ import type { Test } from '@lvce-editor/test-with-playwright'
 
 export const name = 'viewlet.terminal-panel-persistence'
 
-export const test: Test = async ({ expect, KeyBoard, Locator, Panel, Settings }) => {
+export const test: Test = async ({ Command, expect, KeyBoard, Locator, Settings }) => {
   await Settings.update({
     'terminal.backend': 'mock',
   })
 
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   const terminal = Locator('.XtermTerminal')
   await expect(terminal).toBeVisible()
   await terminal.click()
@@ -23,10 +24,12 @@ export const test: Test = async ({ expect, KeyBoard, Locator, Panel, Settings })
   await KeyBoard.press('Enter')
   await expect(terminal).toContainText('persistent-terminal.txt')
 
-  await Panel.hide()
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.hidePanel')
   await expect(terminal).toHaveCount(0)
 
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   const reopenedTerminal = Locator('.XtermTerminal')
   await expect(reopenedTerminal).toBeVisible()
   await reopenedTerminal.click()
@@ -40,7 +43,9 @@ export const test: Test = async ({ expect, KeyBoard, Locator, Panel, Settings })
   await KeyBoard.press('Enter')
   await expect(reopenedTerminal).toHaveCount(0)
 
-  await Panel.hide()
-  await Panel.open('Terminals')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.hidePanel')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Terminals')
   await expect(Locator('.XtermTerminal')).toBeVisible()
 }

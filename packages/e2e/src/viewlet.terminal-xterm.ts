@@ -11,12 +11,13 @@ const runCommand = async (KeyBoard, command) => {
   await KeyBoard.press('Enter')
 }
 
-export const test = async ({ expect, KeyBoard, Locator, Panel, Settings }) => {
+export const test = async ({ Command, expect, KeyBoard, Locator, Settings }) => {
   await Settings.update({
     'terminal.backend': 'mock',
   })
 
-  await Panel.open('Problems')
+  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
+  await Command.execute('Layout.showPanel', 'Problems')
   const terminalsTab = Locator('.PanelTab[name="Terminals"]')
   await terminalsTab.click()
 
