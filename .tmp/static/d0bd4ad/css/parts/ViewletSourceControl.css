@@ -1,0 +1,54 @@
+/* ViewletSourceControl.css */
+.SourceControl {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.SourceControl:focus {
+  outline: var(--FocusOutline);
+  outline-offset: -1px;
+  outline-style: solid;
+  outline-width: 1px;
+}
+
+.ViewSourceControlInput {
+  /* margin: 20px; */
+}
+
+.SourceControlHeader {
+  padding: 5px 12px 6px 20px;
+  contain: content;
+}
+
+.ViewSourceControlInput[aria-busy] {
+  background: lightblue;
+}
+
+.ListItems {
+  user-select: none;
+}
+
+.ListItems.DropTarget {
+  background: darkblue;
+}
+
+.SourceControlItems {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  contain: strict;
+}
+
+.SourceControlBadge {
+}
+
+.SourceControl .InputBox {
+  height: var(--SourceControlInputHeight);
+}
+
+.SourceControl .InputBox::placeholder {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

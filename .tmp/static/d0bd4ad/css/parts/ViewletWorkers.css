@@ -1,0 +1,132 @@
+/* ViewletWorkers.css */
+.WorkersView {
+  contain: strict;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--EditorBackground);
+  color: var(--WorkbenchForeground, white);
+}
+
+.WorkersViewError {
+  box-sizing: border-box;
+  flex: 0 0 30px;
+  height: 30px;
+  margin: 0;
+  overflow: hidden;
+  line-height: 30px;
+}
+
+.WorkersViewTableContainer {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.WorkersViewTableContainer::-webkit-scrollbar {
+  width: 14px;
+}
+
+.WorkersViewTableContainer::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.WorkersViewTableContainer::-webkit-scrollbar-thumb {
+  background: var(--EditorScrollBarBackground);
+}
+
+.WorkersViewTable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+  outline: none;
+}
+
+.WorkersViewTableHeaderCell,
+.WorkersViewWorkerCell {
+  height: 22px;
+  padding: 0 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+}
+
+.WorkersViewMemoryTrend {
+  margin-left: 8px;
+  font-size: 12px;
+}
+
+.WorkersViewMemoryTrendGrowing {
+  color: #f48771;
+}
+
+.WorkersViewMemoryTrendShrinking {
+  color: #89d185;
+}
+
+.WorkersViewTableHeaderCell {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  border-bottom: 1px solid var(--PanelBorder, rgba(128, 128, 128, 0.35));
+  background: var(--EditorBackground);
+  font-weight: 600;
+}
+
+.WorkersViewTableHeaderButton {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.WorkersViewWorkerRow {
+  height: 22px;
+  cursor: default;
+}
+
+.WorkersViewWorkerRowSelected.WorkersViewWorkerRowFocused {
+  background: var(--ListActiveSelectionBackground);
+  color: var(--ListActiveSelectionForeground, white);
+}
+
+.WorkersViewWorkerRowSelected.WorkersViewWorkerRowBlurred {
+  background: var(--ListInactiveSelectionBackground, var(--ListActiveSelectionBackground));
+  color: var(--ListInactiveSelectionForeground, var(--ListActiveSelectionForeground, white));
+}
+
+.WorkersViewContextMenu {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 1000;
+  min-width: 160px;
+  padding: 4px;
+  border: 1px solid var(--MenuBorder, var(--PanelBorder, rgba(128, 128, 128, 0.35)));
+  background: var(--MenuBackground, var(--EditorBackground));
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.WorkersViewContextMenuItem {
+  width: 100%;
+  padding: 4px 8px;
+  border: 0;
+  color: var(--MenuForeground, inherit);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.WorkersViewContextMenuItem:hover,
+.WorkersViewContextMenuItem:focus {
+  background: var(--MenuSelectionBackground, var(--ListActiveSelectionBackground));
+  color: var(--MenuSelectionForeground, var(--ListActiveSelectionForeground, white));
+}

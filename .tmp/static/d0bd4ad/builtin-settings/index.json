@@ -1,0 +1,14 @@
+[
+  "renderer-worker.json",
+  "session-replay-worker.json",
+  "activity-bar-worker.json",
+  "chat-view.json",
+  "component-state-worker.json",
+  "editor-worker.json",
+  "explorer-worker.json",
+  "simple-browser-view.json",
+  "source-control-worker.json",
+  "status-bar-worker.json",
+  "text-search-view.json",
+  "title-bar-worker.json"
+]

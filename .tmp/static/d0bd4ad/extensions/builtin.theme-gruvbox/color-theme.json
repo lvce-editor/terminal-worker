@@ -1,0 +1,222 @@
+{
+  "type": "dark",
+  "colors": {
+    "ActivityBarBackground": "rgb(41, 40, 40)",
+    "ActivityBarActiveForeground": "rgb(168, 153, 132)",
+    "ActivityBarForeground": "rgb(124, 111, 100)",
+
+    "BadgeBackground": "",
+    "BadgeForeground": "",
+
+    "CompletionListBackground": "#383432",
+    "CompletionListForeground": "#d4be98",
+    "CompletionListBorder": "#383432",
+
+    "ContextMenuBackground": "rgb(41, 40, 40)",
+    "ContextMenuForeground": "rgb(168, 153, 132)",
+
+    "EditorBackGround": "rgb(41, 40, 40)",
+    "EditorScrollBarBackground": "rgba(124, 111, 100, 0.5)",
+    "EditorCursorBackground": "#d4be98",
+    "EditorSelectionBackground": "rgba(80, 73, 69, 0.69)",
+
+    "FocusOutline": "",
+
+    "InputBoxBackground": "",
+    "InputBoxForeground": "",
+
+    "ListActiveSelectionBackground": "rgba(69, 64, 61, 0.38)",
+    "ListActiveSelectionForeground": "",
+    "ListHoverBackground": "rgba(69, 64, 61, 0.38)",
+    "ListHoverForeground": "",
+    "ListInactiveSelectionBackground": "",
+    "ListForeground": "rgb(212, 190, 152)",
+
+    "MainBackground": "rgb(41, 40, 40)",
+
+    "MenuBackground": "rgb(41, 40, 40)",
+    "MenuForeground": "rgb(168, 153, 132)",
+    "MenuItemHoverBackground": "rgb(50, 48, 47)",
+
+    "PanelBackground": "rgb(41, 40, 40)",
+    "PanelBorderTopColor": "",
+    "PanelTabHoverForeground": "",
+    "PanelTabActiveForeground": "#a89984",
+    "PanelTabHoverForeground": "#a89984",
+    "PanelTabForeground": "rgb(124, 111, 100)",
+
+    "QuickPickBackground": "rgb(41, 40, 40)",
+    "QuickPickInputBackground": "",
+
+    "SideBarBackground": "rgb(41, 40, 40)",
+    "SideBarForeground": "rgb(168, 153, 132)",
+
+    "SplitButtonBackground": "#a89984",
+    "SplitButtonHoverBackground": "#928374",
+
+    "StatusBarBackground": "rgb(41, 40, 40)",
+    "StatusBarBorderTopColor": "",
+
+    "TabActiveForeground": "rgb(212, 190, 152)",
+    "TabForeground": "rgb(212, 190, 152)",
+    "TabActiveBackground": "",
+    "TabInactiveBackground": "",
+
+    "TabsBackground": "",
+
+    "TitleBarBackground": "rgb(41, 40, 40)",
+    "TitleBarBorderBottomColor": "",
+    "TitleBarForeground": "rgb(168, 153, 132)",
+    "TitleBarColorInactive": "",
+
+    "TreeItemForeground": "rgb(146, 131, 116)",
+
+    "WorkbenchForeground": "#a89984"
+  },
+  "tokenColors": [
+    {
+      "name": "CssSelector",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "CssPropertyName",
+      "foreground": "#89B482"
+    },
+    {
+      "name": "CssPropertyValue",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "TagName",
+      "foreground": "#E78A4E"
+    },
+    {
+      "name": "AttributeName",
+      "foreground": "#D8A657"
+    },
+    {
+      "name": "String",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "PunctuationString",
+      "foreground": ""
+    },
+    {
+      "name": "PunctuationTag",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "JsonPropertyName",
+      "foreground": "#e78a4e"
+    },
+    {
+      "name": "JsonPropertyValueString",
+      "foreground": "#a9b665"
+    },
+    {
+      "name": "LanguageConstant",
+      "foreground": "#d3869b"
+    },
+    {
+      "name": "Keyword",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "Numeric",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "KeywordImport",
+      "foreground": "#89B482"
+    },
+    {
+      "name": "Type",
+      "foreground": ""
+    },
+    {
+      "name": "Macro",
+      "foreground": ""
+    },
+    {
+      "name": "KeywordControl",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "KeywordOperator",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "Regex",
+      "foreground": "#D8A657"
+    },
+    {
+      "name": "Function",
+      "foreground": ""
+    },
+    {
+      "name": "Comment",
+      "foreground": "#928374"
+    },
+    {
+      "name": "Punctuation",
+      "foreground": "#928374"
+    },
+    {
+      "name": "VariableName",
+      "foreground": "#D4BE98"
+    },
+    {
+      "name": "Text",
+      "foreground": "#d4be98"
+    },
+    {
+      "name": "KeywordReturn",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "Heading",
+      "foreground": "#E78A4E"
+    },
+    {
+      "name": "KeywordNew",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "YamlPropertyName",
+      "foreground": "#E78A4E"
+    },
+    {
+      "name": "YamlPropertyValueString",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "Function",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "KeywordThis",
+      "foreground": "#D3869B"
+    },
+    {
+      "name": "KeywordFunction",
+      "foreground": "#EA6962"
+    },
+    {
+      "name": "MarkdownLinkName",
+      "foreground": "#D3869B"
+    },
+    {
+      "name": "MarkdownLinkUrl",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "MarkdownString",
+      "foreground": "#A9B665"
+    },
+    {
+      "name": "KeywordModifier",
+      "foreground": "#E78A4E"
+    }
+  ]
+}

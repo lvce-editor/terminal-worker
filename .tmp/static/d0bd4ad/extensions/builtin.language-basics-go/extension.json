@@ -1,0 +1,21 @@
+{
+  "id": "builtin.language-basics-go",
+  "name": "Language Basics Go",
+  "description": "Provides syntax highlighting and bracket matching in Go files.",
+  "languages": [
+    {
+      "id": "go",
+      "extensions": [
+        ".go"
+      ],
+      "configuration": "./languageConfiguration.json",
+      "tokenize": "src/tokenizeGo.js"
+    }
+  ],
+  "repository": "https://github.com/lvce-editor/language-basics-go",
+  "version": "0.15.0",
+  "lastUpdated": 1786965829,
+  "created": "2022-06-16",
+  "disabled": false,
+  "outputChannels": []
+}

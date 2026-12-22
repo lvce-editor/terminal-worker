@@ -1,0 +1,22 @@
+/* ViewletStorage.css */
+.Storage {
+  user-select: text;
+  position: absolute;
+  white-space: pre;
+  padding: 20px;
+  background: var(--MainBackground);
+}
+
+.StorageTable {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.StorageTable th {
+  text-align: left;
+}
+
+.StorageTable td {
+  text-overflow: ellipsis;
+  overflow: hidden;
+}

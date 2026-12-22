@@ -1,0 +1,1795 @@
+[
+  {
+    "id": "builtin.language-basics-bat",
+    "name": "Language Basics Bat",
+    "description": "Provides syntax highlighting and bracket matching in Windows batch files.",
+    "languages": [
+      {
+        "id": "bat",
+        "extensions": [
+          ".bat",
+          ".cmd"
+        ],
+        "tokenize": "src/tokenizeBat.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-bat",
+    "version": "0.13.0",
+    "lastUpdated": 1786962853,
+    "created": "2022-08-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-bat"
+  },
+  {
+    "id": "builtin.language-basics-c",
+    "name": "Language Basics C",
+    "description": "Provides syntax highlighting and bracket matching in C files.",
+    "languages": [
+      {
+        "id": "c",
+        "extensions": [
+          ".c"
+        ],
+        "tokenize": "src/tokenizeC.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-c",
+    "version": "0.13.0",
+    "lastUpdated": 1789388836,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-c"
+  },
+  {
+    "id": "builtin.language-basics-cobol",
+    "name": "Language Basics COBOL",
+    "description": "Provides syntax highlighting and bracket matching in COBOL files.",
+    "languages": [
+      {
+        "id": "cobol",
+        "extensions": [
+          ".cbl",
+          ".cob",
+          ".cobol",
+          ".cpy"
+        ],
+        "tokenize": "src/tokenizeCobol.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-cobol",
+    "version": "1.8.0",
+    "lastUpdated": 1786963949,
+    "created": "2026-05-18",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-cobol"
+  },
+  {
+    "id": "builtin.language-basics-coffeescript",
+    "name": "Language Basics Coffeescript",
+    "description": "Provides syntax highlighting and bracket matching in Coffeescript files.",
+    "languages": [
+      {
+        "id": "coffeescript",
+        "extensions": [
+          ".coffee"
+        ],
+        "tokenize": "src/tokenizeCoffeeScript.js"
+      }
+    ],
+    "created": "2022-10-05",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-coffeescript"
+  },
+  {
+    "id": "builtin.language-basics-cpp",
+    "name": "Language Basics C++",
+    "description": "Provides syntax highlighting and bracket matching in C++ files.",
+    "languages": [
+      {
+        "id": "cpp",
+        "extensions": [
+          ".cpp",
+          ".cc",
+          ".cxx",
+          ".c++",
+          ".hpp",
+          ".hh",
+          ".hxx",
+          ".h++",
+          ".h",
+          ".ii",
+          ".ino",
+          ".inl",
+          ".ipp",
+          ".ixx",
+          ".tpp",
+          ".txx",
+          ".hpp.in",
+          ".h.in"
+        ],
+        "configuration": "./languageConfiguration.json",
+        "tokenize": "src/tokenizeCpp.js"
+      }
+    ],
+    "created": "2022-06-21",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-cpp"
+  },
+  {
+    "id": "builtin.language-basics-cson",
+    "name": "Language Basics CSON",
+    "description": "Provides syntax highlighting and bracket matching in CSON files.",
+    "languages": [
+      {
+        "id": "cson",
+        "extensions": [
+          ".cson"
+        ],
+        "tokenize": "src/tokenizeCson.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "created": "2023-07-19",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-cson"
+  },
+  {
+    "id": "builtin.language-basics-css",
+    "name": "Language Basics CSS",
+    "description": "Provides syntax highlighting and bracket matching in CSS files.",
+    "languages": [
+      {
+        "id": "css",
+        "extensions": [
+          ".css"
+        ],
+        "tokenize": "src/tokenizeCss.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-css"
+  },
+  {
+    "id": "builtin.language-basics-dart",
+    "name": "Language Basics Dart",
+    "description": "Provides syntax highlighting and bracket matching in Dart files.",
+    "languages": [
+      {
+        "id": "dart",
+        "extensions": [
+          ".dart"
+        ],
+        "tokenize": "src/tokenizeDart.js"
+      }
+    ],
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-dart"
+  },
+  {
+    "id": "builtin.language-basics-desktop",
+    "name": "Language Basics desktop",
+    "description": "Provides syntax highlighting and bracket matching in desktop files.",
+    "languages": [
+      {
+        "id": "desktop",
+        "extensions": [
+          ".desktop"
+        ],
+        "tokenize": "src/tokenizeDesktop.js"
+      }
+    ],
+    "created": "2022-08-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-desktop"
+  },
+  {
+    "id": "builtin.language-basics-docker",
+    "version": "0.0.9",
+    "name": "Language Basics Docker",
+    "description": "Provides syntax highlighting and bracket matching in Dockerfile files.",
+    "languages": [
+      {
+        "id": "dockerfile",
+        "extensions": [
+          ".dockerfile",
+          ".containerfile"
+        ],
+        "fileNames": [
+          "Dockerfile",
+          "Containerfile"
+        ],
+        "fileNamePatterns": [
+          "Dockerfile.*",
+          "Containerfile.*"
+        ],
+        "tokenize": "src/tokenizeDockerfile.js"
+      }
+    ],
+    "created": "2022-08-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-docker"
+  },
+  {
+    "id": "builtin.language-basics-dotenv",
+    "name": "Language Basics Dotenv",
+    "description": "Provides syntax highlighting and bracket matching in dotenv files.",
+    "languages": [
+      {
+        "id": "dotenv",
+        "extensions": [
+          ".env"
+        ],
+        "fileNames": [
+          "sampledotenv",
+          ".env.dev",
+          ".env.development.example",
+          ".env.development",
+          ".env.dist",
+          ".env.example",
+          ".env.local",
+          ".env.localdevelopment",
+          ".env.prod",
+          ".env.production.example",
+          ".env.production",
+          ".env.sample",
+          ".env.test"
+        ],
+        "configuration": "./languageConfiguration.json",
+        "tokenize": "src/tokenizeDotenv.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-dotenv",
+    "version": "1.15.0",
+    "lastUpdated": 1786961718,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-dotenv"
+  },
+  {
+    "id": "builtin.language-basics-editorconfig",
+    "name": "Language Basics Editorconfig",
+    "description": "Provides syntax highlighting and bracket matching in Editorconfig files.",
+    "languages": [
+      {
+        "id": "editorconfig",
+        "extensions": [
+          ".editorconfig"
+        ],
+        "tokenize": "src/tokenizeEditorConfig.js"
+      }
+    ],
+    "created": "2022-08-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-editorconfig"
+  },
+  {
+    "id": "builtin.language-basics-elixir",
+    "name": "Language Basics Elixir",
+    "description": "Provides syntax highlighting and bracket matching in Elixir files.",
+    "languages": [
+      {
+        "id": "elixir",
+        "extensions": [
+          ".ex"
+        ],
+        "tokenize": "src/tokenizeElixir.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-elixir",
+    "version": "0.15.0",
+    "lastUpdated": 1786965824,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-elixir"
+  },
+  {
+    "id": "builtin.language-basics-elm",
+    "name": "Language Basics Elm",
+    "description": "Provides syntax highlighting and bracket matching in Elm files.",
+    "languages": [
+      {
+        "id": "elm",
+        "extensions": [
+          ".elm"
+        ],
+        "tokenize": "src/tokenizeElm.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-elm",
+    "version": "0.15.6",
+    "lastUpdated": 1786455723,
+    "created": "2022-10-05",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-elm"
+  },
+  {
+    "id": "builtin.language-basics-erlang",
+    "name": "Language Basics Erlang",
+    "description": "Provides syntax highlighting and bracket matching in Erlang files.",
+    "languages": [
+      {
+        "id": "erlang",
+        "extensions": [
+          ".erl"
+        ],
+        "tokenize": "src/tokenizeErlang.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-erlang",
+    "version": "0.0.3",
+    "lastUpdated": 1786653758,
+    "created": "2023-07-05",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-erlang"
+  },
+  {
+    "id": "builtin.language-basics-gitattributes",
+    "name": "Language Basics Gitattributes",
+    "description": "Provides syntax highlighting and bracket matching in gitattributes files.",
+    "languages": [
+      {
+        "id": "gitattributes",
+        "extensions": [
+          ".gitattributes"
+        ],
+        "tokenize": "src/tokenizeGitAttributes.js"
+      }
+    ],
+    "created": "2022-09-13",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-gitattributes"
+  },
+  {
+    "id": "builtin.language-basics-gleam",
+    "name": "Language Basics Gleam",
+    "description": "Provides syntax highlighting and bracket matching in Gleam files.",
+    "languages": [
+      {
+        "id": "gleam",
+        "extensions": [
+          ".gleam"
+        ],
+        "tokenize": "src/tokenizeGleam.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-gleam",
+    "version": "1.13.0",
+    "lastUpdated": 1786964259,
+    "created": "2025-06-23",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-gleam"
+  },
+  {
+    "id": "builtin.language-basics-gn",
+    "name": "Language Basics GN",
+    "description": "Provides syntax highlighting and bracket matching in gn files.",
+    "languages": [
+      {
+        "id": "gn",
+        "extensions": [
+          ".gn",
+          ".gni"
+        ],
+        "tokenize": "src/tokenizeGn.js"
+      }
+    ],
+    "created": "2022-12-15",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-gn"
+  },
+  {
+    "id": "builtin.language-basics-go",
+    "name": "Language Basics Go",
+    "description": "Provides syntax highlighting and bracket matching in Go files.",
+    "languages": [
+      {
+        "id": "go",
+        "extensions": [
+          ".go"
+        ],
+        "configuration": "./languageConfiguration.json",
+        "tokenize": "src/tokenizeGo.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-go",
+    "version": "0.15.0",
+    "lastUpdated": 1786965829,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-go"
+  },
+  {
+    "id": "builtin.language-basics-graphql",
+    "name": "Language Basics Graphql",
+    "description": "Provides syntax highlighting and bracket matching in Graphql files.",
+    "repository": "https://github.com/lvce-editor/language-basics-graphql",
+    "languages": [
+      {
+        "id": "graphql",
+        "extensions": [
+          ".gql",
+          ".graphql",
+          ".graphqls"
+        ],
+        "tokenize": "src/tokenizeGraphql.js"
+      }
+    ],
+    "version": "0.12.0",
+    "lastUpdated": 1786963059,
+    "created": "2022-10-07",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-graphql"
+  },
+  {
+    "id": "builtin.language-basics-html",
+    "name": "Language Basics HTML",
+    "description": "Provides syntax highlighting and bracket matching in HTML files.",
+    "languages": [
+      {
+        "id": "html",
+        "extensions": [
+          ".html"
+        ],
+        "tokenize": "src/tokenizeHtml.js",
+        "configuration": "./languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-html",
+    "version": "1.8.1",
+    "lastUpdated": 1787659818,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-html"
+  },
+  {
+    "id": "builtin.language-basics-java",
+    "name": "Language Basics Java",
+    "description": "Provides syntax highlighting and bracket matching in Java files.",
+    "languages": [
+      {
+        "id": "java",
+        "extensions": [
+          ".java"
+        ],
+        "tokenize": "src/tokenizeJava.js",
+        "configuration": "./languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-java",
+    "version": "0.17.0",
+    "lastUpdated": 1786962068,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-java"
+  },
+  {
+    "id": "builtin.language-basics-javascript",
+    "name": "Language Basics JavaScript",
+    "description": "Provides syntax highlighting and bracket matching in JavaScript files.",
+    "languages": [
+      {
+        "id": "javascript",
+        "extensions": [
+          ".js",
+          ".es6",
+          ".mjs",
+          ".cjs",
+          ".pac"
+        ],
+        "tokenize": "src/tokenizeJavaScript.js",
+        "configuration": "./languageConfiguration.json",
+        "firstLine": "^#!.*\\bnode"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-javascript",
+    "version": "1.15.0",
+    "lastUpdated": 1786962204,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-javascript"
+  },
+  {
+    "id": "builtin.language-basics-json",
+    "name": "Language Basics JSON",
+    "description": "Provides syntax highlighting and bracket matching in JSON files.",
+    "languages": [
+      {
+        "id": "json",
+        "extensions": [
+          ".babelrc",
+          ".bowerrc",
+          ".code-profile",
+          ".code-snippets",
+          ".code-workspace",
+          ".cpuprofile",
+          ".css.map",
+          ".eslintrc.json",
+          ".eslintrc",
+          ".geojson",
+          ".github-issues",
+          ".har",
+          ".heapsnapshot",
+          ".hintrc",
+          ".ipynb",
+          ".js.map",
+          ".jscsrc",
+          ".jsfmtrc",
+          ".jshintrc",
+          ".jslintrc",
+          ".json",
+          ".jsonld",
+          ".mention-bot",
+          ".mjs.map",
+          ".prettierrc",
+          ".sublime-project",
+          ".swcrc",
+          ".tour",
+          ".ts.map",
+          ".webmanifest"
+        ],
+        "fileNames": [
+          "composer.lock",
+          ".watchmanconfig",
+          ".all-contributorsrc",
+          ".imgbotconfig",
+          ".stylelintrc",
+          ".parcelrc",
+          ".publishrc",
+          ".whitesource",
+          ".mention-bot",
+          "pdfjs.config",
+          "tsconfig.tsbuildinfo",
+          ".gdntsa",
+          ".nycrc",
+          "manifest.webapp",
+          ".alexrc",
+          ".yarn-integrity",
+          "tsconfig.tsbuildinfo"
+        ],
+        "tokenize": "src/tokenizeJson.js",
+        "configuration": "./languageConfiguration.json"
+      },
+      {
+        "id": "jsonc",
+        "extensions": [
+          ".jsonc"
+        ],
+        "fileNames": [
+          "settings.json"
+        ],
+        "tokenize": "src/tokenizeJson.js",
+        "configuration": "./languageConfiguration.json"
+      },
+      {
+        "id": "jsonl",
+        "extensions": [
+          ".jsonl"
+        ],
+        "tokenize": "src/tokenizeJson.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-json",
+    "version": "2.11.1",
+    "lastUpdated": 1788452200,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-json"
+  },
+  {
+    "id": "builtin.language-basics-json5",
+    "name": "Language Basics JSON5",
+    "description": "Provides syntax highlighting and bracket matching in JSON5 files.",
+    "languages": [
+      {
+        "id": "json5",
+        "extensions": [
+          ".json5"
+        ],
+        "tokenize": "src/tokenizeJson5.js"
+      }
+    ],
+    "created": "2022-12-13",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-json5"
+  },
+  {
+    "id": "builtin.language-basics-jsx",
+    "name": "Language Basics Jsx",
+    "description": "Provides syntax highlighting and bracket matching in Jsx files.",
+    "languages": [
+      {
+        "id": "jsx",
+        "extensions": [
+          ".jsx"
+        ],
+        "tokenize": "src/tokenizeJsx.js",
+        "configuration": "./languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-jsx",
+    "version": "1.11.0",
+    "lastUpdated": 1786399490,
+    "created": "2023-01-30",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-jsx"
+  },
+  {
+    "id": "builtin.language-basics-julia",
+    "name": "Language Basics Julia",
+    "description": "Provides syntax highlighting and bracket matching in Julia files.",
+    "languages": [
+      {
+        "id": "julia",
+        "extensions": [
+          ".jl"
+        ],
+        "tokenize": "src/tokenizeJulia.js"
+      }
+    ],
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-julia"
+  },
+  {
+    "id": "builtin.language-basics-kotlin",
+    "name": "Language Basics Kotlin",
+    "description": "Provides syntax highlighting and bracket matching in Kotlin files.",
+    "languages": [
+      {
+        "id": "kotlin",
+        "extensions": [
+          ".kt"
+        ],
+        "tokenize": "src/tokenizeKotlin.js"
+      }
+    ],
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-kotlin"
+  },
+  {
+    "id": "builtin.language-basics-less",
+    "name": "Language Basics Less",
+    "description": "Provides syntax highlighting and bracket matching in Less files.",
+    "languages": [
+      {
+        "id": "less",
+        "extensions": [
+          ".less"
+        ],
+        "tokenize": "src/tokenizeLess.js"
+      }
+    ],
+    "created": "2022-10-05",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-less"
+  },
+  {
+    "id": "builtin.language-basics-markdown",
+    "name": "Language Basics Markdown",
+    "description": "Provides syntax highlighting and bracket matching in Markdown files.",
+    "languages": [
+      {
+        "id": "markdown",
+        "extensions": [
+          ".md",
+          ".markdown"
+        ],
+        "tokenize": "src/tokenizeMarkdown.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-markdown",
+    "version": "0.14.0",
+    "lastUpdated": 1786962775,
+    "created": "2022-08-17",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-markdown"
+  },
+  {
+    "id": "builtin.language-basics-mdx",
+    "name": "Language Basics Mdx",
+    "description": "Provides syntax highlighting and bracket matching in Mdx files.",
+    "languages": [
+      {
+        "id": "mdx",
+        "extensions": [
+          ".mdx"
+        ],
+        "tokenize": "src/tokenizeMdx.js"
+      }
+    ],
+    "created": "2023-01-30",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-mdx"
+  },
+  {
+    "id": "builtin.language-basics-nix",
+    "name": "Language Basics Nix",
+    "description": "Provides syntax highlighting and bracket matching in Nix files.",
+    "languages": [
+      {
+        "id": "nix",
+        "extensions": [
+          ".nix"
+        ],
+        "tokenize": "src/tokenizeNix.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "created": "2024-02-25",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-nix"
+  },
+  {
+    "id": "builtin.language-basics-nvmrc",
+    "name": "Language Basics nvmrc",
+    "description": "Provides syntax highlighting in nvmrc files.",
+    "languages": [
+      {
+        "id": "nvmrc",
+        "fileNames": [
+          ".nvmrc",
+          ".node-version"
+        ],
+        "tokenize": "src/tokenizeNvmrc.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-nvmrc",
+    "version": "0.13.0",
+    "lastUpdated": 1786962714,
+    "created": "2022-09-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-nvmrc"
+  },
+  {
+    "id": "builtin.language-basics-perl",
+    "name": "Language Basics Perl",
+    "description": "Provides syntax highlighting and bracket matching in Perl files.",
+    "languages": [
+      {
+        "id": "perl",
+        "extensions": [
+          ".pl",
+          ".pm",
+          ".pod",
+          ".t",
+          ".pL",
+          ".psgi"
+        ],
+        "tokenize": "src/tokenizePerl.js",
+        "firstLine": "^#!.*\\bperl\\b"
+      }
+    ],
+    "created": "2022-09-01",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-perl"
+  },
+  {
+    "id": "builtin.language-basics-plaintext",
+    "name": "Language Basics Plaintext",
+    "description": "Provides syntax highlighting and bracket matching in Plaintext files.",
+    "languages": [
+      {
+        "id": "plaintext",
+        "extensions": [
+          ".txt"
+        ],
+        "tokenize": "src/tokenizePlaintext.js"
+      }
+    ],
+    "created": "2022-08-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-plaintext"
+  },
+  {
+    "id": "builtin.language-basics-powershell",
+    "name": "Language Basics powershell",
+    "description": "Provides syntax highlighting and bracket matching in Windows powershellch files.",
+    "languages": [
+      {
+        "id": "powershell",
+        "extensions": [
+          ".ps1",
+          ".psm1",
+          ".psd1",
+          ".pssc",
+          ".psrc"
+        ],
+        "tokenize": "src/tokenizePowershell.js"
+      }
+    ],
+    "created": "2022-08-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-powershell"
+  },
+  {
+    "id": "builtin.language-basics-python",
+    "name": "Language Basics Python",
+    "description": "Provides syntax highlighting and bracket matching in Python files.",
+    "languages": [
+      {
+        "id": "python",
+        "extensions": [
+          ".py"
+        ],
+        "fileNames": [
+          "SCsub",
+          "SConstruct"
+        ],
+        "configuration": "./languageConfiguration.json",
+        "tokenize": "src/tokenizePython.js",
+        "firstLine": "^#!\\s*/?.*\\bpython[0-9.-]*\\b"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-python",
+    "version": "0.16.2",
+    "lastUpdated": 1790185740,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-python"
+  },
+  {
+    "id": "builtin.language-basics-r",
+    "name": "Language Basics R",
+    "description": "Provides syntax highlighting and bracket matching in R files.",
+    "languages": [
+      {
+        "id": "r",
+        "extensions": [
+          ".r",
+          ".rhistory",
+          ".rprofile",
+          ".rt"
+        ],
+        "tokenize": "src/tokenizeR.js"
+      }
+    ],
+    "created": "2022-10-07",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-r"
+  },
+  {
+    "id": "builtin.language-basics-roc",
+    "name": "Language Basics Roc",
+    "description": "Provides syntax highlighting and bracket matching in Roc files.",
+    "languages": [
+      {
+        "id": "roc",
+        "extensions": [
+          ".roc"
+        ],
+        "tokenize": "src/tokenizeRoc.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-roc",
+    "version": "0.2.0",
+    "lastUpdated": "2026-08-17T11:07:53.000Z",
+    "created": "2026-08-15",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-roc"
+  },
+  {
+    "id": "builtin.language-basics-ruby",
+    "name": "Language Basics Ruby",
+    "description": "Provides syntax highlighting and bracket matching in Ruby files.",
+    "languages": [
+      {
+        "id": "ruby",
+        "extensions": [
+          ".rb",
+          ".rbx",
+          ".rjs",
+          ".gemspec",
+          ".rake",
+          ".ru",
+          ".erb",
+          ".podspec",
+          ".rbi"
+        ],
+        "fileNames": [
+          "rakefile",
+          "gemfile",
+          "guardfile",
+          "podfile",
+          "capfile",
+          "cheffile",
+          "hobofile",
+          "vagrantfile",
+          "appraisals",
+          "rantfile",
+          "berksfile",
+          "berksfile.lock",
+          "thorfile",
+          "puppetfile",
+          "dangerfile",
+          "brewfile",
+          "fastfile",
+          "appfile",
+          "deliverfile",
+          "matchfile",
+          "scanfile",
+          "snapfile",
+          "gymfile"
+        ],
+        "firstLine": "^#!\\s*/.*\\bruby\\b",
+        "tokenize": "src/tokenizeRuby.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-ruby",
+    "version": "0.10.0",
+    "lastUpdated": 1786963576,
+    "created": "2022-12-28",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-ruby"
+  },
+  {
+    "id": "builtin.language-basics-rust",
+    "name": "Language Basics Rust",
+    "description": "Provides syntax highlighting and bracket matching in Rust files.",
+    "languages": [
+      {
+        "id": "rust",
+        "extensions": [
+          ".rs"
+        ],
+        "tokenize": "src/tokenizeRust.js"
+      }
+    ],
+    "created": "2022-09-25",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-rust"
+  },
+  {
+    "id": "builtin.language-basics-scss",
+    "name": "Language Basics Scss",
+    "description": "Provides syntax highlighting and bracket matching in Scss files.",
+    "languages": [
+      {
+        "id": "scss",
+        "extensions": [
+          ".scss"
+        ],
+        "tokenize": "src/tokenizeScss.js"
+      }
+    ],
+    "created": "2023-01-03",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-scss"
+  },
+  {
+    "id": "builtin.language-basics-shellscript",
+    "name": "Language Basics Shell Script",
+    "description": "Provides syntax highlighting and bracket matching in Shell Script files.",
+    "languages": [
+      {
+        "id": "shellscript",
+        "extensions": [
+          ".sh",
+          ".bash",
+          ".bashrc",
+          ".bash_aliases",
+          ".bash_profile",
+          ".bash_login",
+          ".ebuild",
+          ".profile",
+          ".bash_logout",
+          ".xprofile",
+          ".xsession",
+          ".xsessionrc",
+          ".Xsession",
+          ".zsh",
+          ".zshrc",
+          ".zprofile",
+          ".zlogin",
+          ".zlogout",
+          ".zshenv",
+          ".zsh-theme",
+          ".fish",
+          ".ksh",
+          ".csh",
+          ".cshrc",
+          ".tcshrc",
+          ".yashrc",
+          ".yash_profile"
+        ],
+        "fileNames": [
+          "APKBUILD",
+          "PKGBUILD",
+          ".INSTALL",
+          ".envrc",
+          ".hushlogin",
+          "zshrc",
+          "zshenv",
+          "zlogin",
+          "zprofile",
+          "zlogout",
+          "bashrc_Apple_Terminal",
+          "zshrc_Apple_Terminal",
+          "xvfb.init"
+        ],
+        "firstLine": "^#!.*\\b(bash|fish|zsh|sh|ksh|dtksh|pdksh|mksh|ash|dash|yash|sh|csh|jcsh|tcsh|itcsh).*|^#\\s*-\\*-[^*]*mode:\\s*shell-script[^*]*-\\*-",
+        "tokenize": "src/tokenizeShellScript.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-shellscript",
+    "version": "1.11.1",
+    "lastUpdated": 1789387060,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-shellscript"
+  },
+  {
+    "id": "builtin.language-basics-svelte",
+    "version": "0.0.0-dev",
+    "name": "Language Basics Svelte",
+    "description": "Provides syntax highlighting and bracket matching in Svelte files.",
+    "languages": [
+      {
+        "id": "svelte",
+        "extensions": [
+          ".svelte"
+        ],
+        "tokenize": "src/tokenizeSvelte.js"
+      }
+    ],
+    "created": "2022-10-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-svelte"
+  },
+  {
+    "id": "builtin.language-basics-terraform",
+    "name": "Language Basics Terraform",
+    "description": "Provides syntax highlighting and bracket matching in Terraform files.",
+    "languages": [
+      {
+        "id": "terraform",
+        "extensions": [
+          ".tf"
+        ],
+        "tokenize": "src/tokenizeTerraform.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "created": "2023-10-21",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-terraform"
+  },
+  {
+    "id": "builtin.language-basics-toml",
+    "version": "2.9.0",
+    "name": "Language Basics Toml",
+    "description": "Provides syntax highlighting and bracket matching in Toml files.",
+    "languages": [
+      {
+        "id": "toml",
+        "extensions": [
+          ".toml",
+          ".tml",
+          ".replit"
+        ],
+        "fileNames": [
+          "Cargo.lock",
+          "Gopkg.lock"
+        ],
+        "tokenize": "src/tokenizeToml.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-toml",
+    "lastUpdated": 1786963051,
+    "created": "2022-08-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-toml"
+  },
+  {
+    "id": "builtin.language-basics-typescript",
+    "name": "Language Basics TypeScript",
+    "description": "Provides syntax highlighting and bracket matching in TypeScript files.",
+    "languages": [
+      {
+        "id": "typescript",
+        "extensions": [
+          ".ts",
+          ".mts",
+          ".cts"
+        ],
+        "tokenize": "src/tokenizeTypeScript.js",
+        "configuration": "languageConfiguration.json"
+      },
+      {
+        "id": "typescriptreact",
+        "extensions": [
+          ".tsx"
+        ],
+        "tokenize": "src/tokenizeTypeScriptReact.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-typescript",
+    "version": "3.20.8",
+    "lastUpdated": "2026-10-02T12:22:54.000Z",
+    "created": "2022-06-26",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-typescript"
+  },
+  {
+    "id": "builtin.language-basics-vue",
+    "name": "Language Basics Vue",
+    "description": "Provides syntax highlighting and bracket matching in Vue files.",
+    "languages": [
+      {
+        "id": "vue",
+        "extensions": [
+          ".vue"
+        ],
+        "tokenize": "src/tokenizeVue.js",
+        "configuration": "./languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-vue",
+    "version": "0.12.0",
+    "lastUpdated": 1786963728,
+    "created": "2023-01-21",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-vue"
+  },
+  {
+    "id": "builtin.language-basics-wgsl",
+    "name": "Language Basics WGSL",
+    "description": "Provides syntax highlighting and bracket matching in WebGPU Shader Language files.",
+    "languages": [
+      {
+        "id": "wgsl",
+        "extensions": [
+          ".wgsl"
+        ],
+        "tokenize": "src/tokenizeWgsl.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "created": "2023-07-28",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-wgsl"
+  },
+  {
+    "id": "builtin.language-basics-xml",
+    "name": "Language Basics XML",
+    "description": "Provides syntax highlighting and bracket matching in XML files.",
+    "languages": [
+      {
+        "id": "xml",
+        "extensions": [
+          ".ascx",
+          ".atom",
+          ".axaml",
+          ".axml",
+          ".bpmn",
+          ".cpt",
+          ".csl",
+          ".csproj.user",
+          ".csproj",
+          ".dita",
+          ".ditamap",
+          ".dtd",
+          ".dtml",
+          ".ent",
+          ".fsproj",
+          ".fxml",
+          ".iml",
+          ".isml",
+          ".jmx",
+          ".launch",
+          ".menu",
+          ".mod",
+          ".mxml",
+          ".nuspec",
+          ".opml",
+          ".owl",
+          ".plist",
+          ".proj",
+          ".props",
+          ".pt",
+          ".publishsettings",
+          ".pubxml.user",
+          ".pubxml",
+          ".rbxlx",
+          ".rbxmx",
+          ".rdf",
+          ".rng",
+          ".rss",
+          ".shproj",
+          ".storyboard",
+          ".svg",
+          ".targets",
+          ".tld",
+          ".tmx",
+          ".vbproj.user",
+          ".vbproj",
+          ".vcxproj.filters",
+          ".vcxproj",
+          ".vsixmanifest",
+          ".wsdl",
+          ".wxi",
+          ".wxl",
+          ".wxs",
+          ".xaml",
+          ".xbl",
+          ".xib",
+          ".xlf",
+          ".xliff",
+          ".xml",
+          ".xoml",
+          ".xpdl",
+          ".xsd",
+          ".xul",
+          ".tmtheme",
+          ".mm",
+          ".tmDragCommand",
+          ".tmCommand",
+          ".natvis",
+          ".xcscheme",
+          ".xcsettings",
+          ".xsl"
+        ],
+        "fileNames": [
+          ".project",
+          "resources.grd"
+        ],
+        "tokenize": "src/tokenizeXml.js"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-xml",
+    "version": "1.10.0",
+    "lastUpdated": 1786392191,
+    "created": "2022-08-20",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-xml"
+  },
+  {
+    "id": "builtin.language-basics-yaml",
+    "name": "Language Basics Yaml",
+    "description": "Provides syntax highlighting and bracket matching in Yaml files.",
+    "languages": [
+      {
+        "id": "yaml",
+        "extensions": [
+          ".yml",
+          ".eyaml",
+          ".eyml",
+          ".yaml",
+          ".cff"
+        ],
+        "fileNames": [
+          ".travis.yml.off"
+        ],
+        "tokenize": "src/tokenizeYaml.js",
+        "configuration": "./languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-yaml",
+    "version": "1.11.1",
+    "lastUpdated": 1790636647,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-yaml"
+  },
+  {
+    "id": "builtin.language-basics-zig",
+    "name": "Language Basics Zig",
+    "description": "Provides syntax highlighting and bracket matching in Zig files.",
+    "languages": [
+      {
+        "id": "zig",
+        "extensions": [
+          ".zig"
+        ],
+        "tokenize": "src/tokenizeZig.js",
+        "configuration": "languageConfiguration.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-basics-zig",
+    "version": "0.3.0",
+    "lastUpdated": "2026-08-17T11:06:41.000Z",
+    "created": "2026-08-13",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-basics-zig"
+  },
+  {
+    "id": "builtin.language-features-json",
+    "name": "Language Features json",
+    "description": "Provides rich language support for JSON files",
+    "activation": [
+      "onLanguage:json",
+      "onDocumentSymbol:json",
+      "onCompletion:json",
+      "onDiagnostic:json",
+      "onTabCompletion:json",
+      "onHover:json"
+    ],
+    "browser": "dist/languageFeaturesJsonMain.js",
+    "isolated": true,
+    "icon": "./icon.png",
+    "commands": [],
+    "completionProviders": [
+      {
+        "id": "json.provideCompletions.json",
+        "languageId": "json"
+      }
+    ],
+    "diagnosticProviders": [
+      {
+        "id": "json.provideDiagnostics.json",
+        "languageId": "json"
+      }
+    ],
+    "hoverProviders": [
+      {
+        "id": "json.provideHover.json",
+        "languageId": "json"
+      }
+    ],
+    "languages": [
+      {
+        "id": "json",
+        "extensions": [
+          ".json"
+        ]
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/language-features-json",
+    "version": "1.24.0",
+    "lastUpdated": "2026-09-23T23:21:24.000Z",
+    "created": "2024-02-28",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.language-features-json"
+  },
+  {
+    "id": "builtin.media-preview",
+    "name": "Media Preview",
+    "description": "Media Preview",
+    "repository": "https://github.com/lvce-editor/media-preview",
+    "browser": "dist/mediaPreviewMain.js",
+    "contentSecurityPolicy": [
+      "default-src 'none'",
+      "script-src 'self'"
+    ],
+    "isolated": true,
+    "workerName": "Media Preview Worker",
+    "configuration": {
+      "mediaPreview.cachingEnabled": {
+        "type": "boolean",
+        "default": false,
+        "description": "Cache converted HEIC and HEIF preview images to make subsequent previews faster."
+      }
+    },
+    "activation": [
+      "onView:builtin.media-preview"
+    ],
+    "languages": [],
+    "rpc": [
+      {
+        "id": "builtin.media-preview.image-conversion-worker",
+        "type": "web-worker",
+        "name": "Media Preview Image Conversion Worker",
+        "url": "dist/imageConversionWorkerMain.js",
+        "contentSecurityPolicy": [
+          "default-src 'none'",
+          "script-src 'self' 'unsafe-eval'"
+        ]
+      }
+    ],
+    "views": [
+      {
+        "eventListeners": [
+          {
+            "name": "handleMediaPreviewImageError",
+            "params": [
+              "handleMediaPreviewImageError",
+              "event.currentTarget.dataset.sourceUrl"
+            ]
+          },
+          {
+            "name": "handleMediaPreviewImageLoad",
+            "params": [
+              "handleMediaPreviewImageLoad",
+              "event.currentTarget.dataset.sourceUrl",
+              "event.currentTarget.naturalWidth",
+              "event.currentTarget.naturalHeight"
+            ]
+          },
+          {
+            "name": "handleMediaPreviewKeyDown",
+            "params": [
+              "handleMediaPreviewKeyDown",
+              "event.key"
+            ]
+          },
+          {
+            "name": "handleMediaPreviewPointerDown",
+            "params": [
+              "handleMediaPreviewPointerDown",
+              "event.button",
+              "event.clientX",
+              "event.clientY"
+            ],
+            "preventDefault": true,
+            "trackPointerEvents": [
+              "handleMediaPreviewPointerMove",
+              "handleMediaPreviewPointerUp"
+            ]
+          },
+          {
+            "name": "handleMediaPreviewPointerMove",
+            "params": [
+              "handleMediaPreviewPointerMove",
+              "event.clientX",
+              "event.clientY"
+            ],
+            "preventDefault": true
+          },
+          {
+            "name": "handleMediaPreviewPointerUp",
+            "params": [
+              "handleMediaPreviewPointerUp",
+              "event.clientX",
+              "event.clientY"
+            ],
+            "preventDefault": true
+          },
+          {
+            "name": "handleMediaPreviewWheel",
+            "params": [
+              "handleMediaPreviewWheel",
+              "event.deltaY",
+              "event.deltaMode",
+              "event.currentTarget.clientWidth",
+              "event.currentTarget.clientHeight",
+              "event.currentTarget.ownerDocument.defaultView.devicePixelRatio"
+            ],
+            "passive": true
+          }
+        ],
+        "id": "builtin.media-preview",
+        "title": "Media Preview",
+        "kind": "virtualDom",
+        "type": "preview",
+        "css": "media/index.css",
+        "selector": [
+          ".png",
+          ".apng",
+          ".jpg",
+          ".jpeg",
+          ".jpe",
+          ".jfif",
+          ".avif",
+          ".svg",
+          ".gif",
+          ".ico",
+          ".webp",
+          ".bmp",
+          ".heic",
+          ".HEIC",
+          ".heif",
+          ".HEIF",
+          ".tif",
+          ".tiff"
+        ],
+        "showSideBarHeader": false
+      }
+    ],
+    "version": "2.18.0",
+    "lastUpdated": "2026-10-03T20:58:44.000Z",
+    "created": "2024-09-07",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.media-preview"
+  },
+  {
+    "id": "builtin.theme-atom-one-dark",
+    "name": "Atom One Dark Theme",
+    "description": "One Dark Theme based on Atom",
+    "repository": "https://github.com/lvce-editor/theme-atom-one-dark",
+    "colorThemes": [
+      {
+        "id": "atom-one-dark",
+        "label": "Atom One Dark",
+        "path": "color-theme.json"
+      }
+    ],
+    "version": "1.8.0",
+    "lastUpdated": 1786961388,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-atom-one-dark"
+  },
+  {
+    "id": "builtin.theme-ayu",
+    "name": "Ayu Theme",
+    "description": "A simple theme with bright colors and comes in three versions — dark, light and mirage for all day long comfortable work.",
+    "categories": [
+      "Themes"
+    ],
+    "colorThemes": [
+      {
+        "id": "ayu",
+        "label": "Ayu",
+        "path": "color-theme.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/theme-ayu",
+    "version": "1.14.0",
+    "lastUpdated": 1786961440,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-ayu"
+  },
+  {
+    "id": "builtin.theme-cobalt2",
+    "name": "Cobalt 2 Theme",
+    "description": "Theme based on the the Official Cobalt2 theme by Wes Bos.",
+    "icon": "images/logo.png",
+    "categories": [
+      "Themes"
+    ],
+    "repository": "https://github.com/lvce-editor/theme-cobalt2",
+    "colorThemes": [
+      {
+        "id": "cobalt2",
+        "label": "Cobalt 2",
+        "path": "color-theme.json"
+      }
+    ],
+    "version": "1.11.0",
+    "lastUpdated": 1786961528,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-cobalt2"
+  },
+  {
+    "id": "builtin.theme-gruvbox",
+    "name": "Gruvbox Theme",
+    "description": "Theme based on gruvbox-material-vscode theme by sainnhe",
+    "repository": "https://github.com/lvce-editor/theme-gruvbox",
+    "colorThemes": [
+      {
+        "id": "gruvbox",
+        "label": "Gruvbox",
+        "path": "color-theme.json"
+      }
+    ],
+    "version": "1.13.0",
+    "lastUpdated": 1786309447,
+    "created": "2022-10-06",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-gruvbox"
+  },
+  {
+    "id": "builtin.high-contrast-theme",
+    "name": "High Contrast Theme",
+    "colorThemes": [
+      {
+        "id": "high-contrast",
+        "label": "High Contrast",
+        "path": "color-theme.json"
+      }
+    ],
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-high-contrast"
+  },
+  {
+    "id": "builtin.theme-material",
+    "name": "Material Theme",
+    "description": "The most epic theme now for Visual Studio Code",
+    "colorThemes": [
+      {
+        "id": "material",
+        "label": "Material",
+        "path": "color-theme.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/theme-material",
+    "version": "0.12.0",
+    "lastUpdated": 1786961584,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-material"
+  },
+  {
+    "id": "builtin.theme-monokai",
+    "name": "Monokai Theme",
+    "colorThemes": [
+      {
+        "id": "monokai",
+        "label": "Monokai",
+        "path": "color-theme.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/theme-monokai",
+    "version": "0.17.0",
+    "lastUpdated": 1789238990,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-monokai"
+  },
+  {
+    "id": "builtin.theme-noctis-uva",
+    "name": "Noctis Uva Theme",
+    "description": "",
+    "colorThemes": [
+      {
+        "id": "noctis-uva",
+        "label": "Noctis Uva",
+        "path": "color-theme.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/theme-noctis-uva",
+    "version": "0.10.0",
+    "lastUpdated": 1786341476,
+    "created": "2022-10-09",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-noctis-uva"
+  },
+  {
+    "id": "builtin.theme-palenight",
+    "name": "Palenight Theme",
+    "description": "An elegant and juicy material-inspired theme for Visual Studio Code.",
+    "colorThemes": [
+      {
+        "id": "palenight",
+        "label": "Palenight",
+        "path": "color-theme.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/theme-palenight",
+    "version": "0.12.0",
+    "lastUpdated": 1787260531,
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-palenight"
+  },
+  {
+    "id": "builtin.theme-slime",
+    "name": "Slime Theme",
+    "description": "",
+    "icon": "icon.png",
+    "colorThemes": [
+      {
+        "id": "slime",
+        "label": "Slime",
+        "path": "color-theme.json"
+      }
+    ],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.theme-slime"
+  },
+  {
+    "id": "builtin.video-preview",
+    "name": "Video Preview",
+    "description": "Video Preview",
+    "repository": "https://github.com/lvce-editor/video-preview",
+    "browser": "dist/videoPreviewMain.js",
+    "contentSecurityPolicy": [
+      "default-src 'none'",
+      "script-src 'self'"
+    ],
+    "isolated": true,
+    "workerName": "Video Preview Worker",
+    "activation": [
+      "onView:builtin.video-preview"
+    ],
+    "languages": [],
+    "views": [
+      {
+        "id": "builtin.video-preview",
+        "title": "Video Preview",
+        "kind": "virtualDom",
+        "type": "preview",
+        "css": "media/index.css",
+        "selector": [
+          ".mp4",
+          ".mov",
+          ".avi",
+          ".wmv",
+          ".avchd",
+          ".webm",
+          ".ogv",
+          ".flv"
+        ],
+        "showSideBarHeader": false
+      }
+    ],
+    "version": "1.24.1",
+    "lastUpdated": "2026-08-26T08:16:57.000Z",
+    "created": "2024-09-26",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.video-preview"
+  },
+  {
+    "id": "builtin.vscode-icons",
+    "name": "VSCode Icons",
+    "description": "Icons for Visual Studio Code",
+    "icon": "./icon.png",
+    "iconThemes": [
+      {
+        "id": "vscode-icons",
+        "label": "VSCode Icons",
+        "path": "icon-theme.json"
+      }
+    ],
+    "repository": "https://github.com/lvce-editor/vscode-icons",
+    "version": "2.9.1",
+    "lastUpdated": "2026-08-13T13:21:47.000Z",
+    "created": "2022-06-16",
+    "disabled": false,
+    "outputChannels": [],
+    "path": "/terminal-worker/d0bd4ad/extensions/builtin.vscode-icons"
+  }
+]

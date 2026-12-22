@@ -22,7 +22,7 @@ test('close during creation waits for creation and releases exactly once', async
   expect(release).not.toHaveBeenCalled()
   created.resolve()
   await Promise.all([opening, closing])
-  expect(invoke.mock.calls.map(([method]) => method)).toEqual(['Terminal.create', 'Terminal.dispose'])
+  expect(invoke.mock.calls.map(([method]) => method)).toStrictEqual(['Terminal.create', 'Terminal.dispose'])
   expect(release).toHaveBeenCalledTimes(1)
   expect(send).not.toHaveBeenCalled()
 })
@@ -38,7 +38,7 @@ test('failed terminal creation releases its reservation and removes state', asyn
 test('persistent creation forwards the capability and restore-only flag', async () => {
   invoke.mockResolvedValueOnce({ attached: true })
   const options = { restoreOnly: true, sessionToken: 'a'.repeat(64) }
-  expect(await Terminal.create(203, '/', 'bash', [], options)).toEqual({ attached: true })
+  expect(await Terminal.create(203, '/', 'bash', [], options)).toStrictEqual({ attached: true })
   expect(invoke).toHaveBeenLastCalledWith('Terminal.create', 203, '/', 'bash', [], options)
   await Terminal.dispose(203)
 })
@@ -46,7 +46,7 @@ test('persistent creation forwards the capability and restore-only flag', async 
 test('expired restore releases its connection without spawning or keeping terminal state', async () => {
   release.mockClear()
   invoke.mockResolvedValueOnce({ attached: false })
-  expect(await Terminal.create(204, '/', 'bash', [], { restoreOnly: true, sessionToken: 'b'.repeat(64) })).toEqual({ attached: false })
+  expect(await Terminal.create(204, '/', 'bash', [], { restoreOnly: true, sessionToken: 'b'.repeat(64) })).toStrictEqual({ attached: false })
   await Terminal.dispose(204)
   expect(release).toHaveBeenCalledTimes(1)
 })
@@ -56,7 +56,7 @@ test('screen snapshots are forwarded intact before live output', async () => {
   const snapshot = { columns: 100, data: 'screen', rows: 30 }
   await Terminal.handleMessage(205, 'handleRestore', snapshot)
   await Terminal.handleMessage(205, 'handleData', 'live')
-  expect(rendererInvoke.mock.calls).toEqual([
+  expect(rendererInvoke.mock.calls).toStrictEqual([
     ['Viewlet.send', 205, 'handleRestore', snapshot],
     ['Viewlet.send', 205, 'handleData', new TextEncoder().encode('live')],
   ])

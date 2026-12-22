@@ -1,0 +1,16 @@
+{
+  "name": "@lvce-editor/renderer-process",
+  "version": "30.68.6",
+  "keywords": [
+    "lvce-editor",
+    "renderer-process"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lvce-editor/renderer-process.git"
+  },
+  "license": "MIT",
+  "author": "Lvce Editor",
+  "type": "module",
+  "main": "dist/rendererProcessMain.js"
+}

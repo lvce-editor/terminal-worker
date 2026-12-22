@@ -1,0 +1,17 @@
+{
+  "id": "builtin.language-basics-mdx",
+  "name": "Language Basics Mdx",
+  "description": "Provides syntax highlighting and bracket matching in Mdx files.",
+  "languages": [
+    {
+      "id": "mdx",
+      "extensions": [
+        ".mdx"
+      ],
+      "tokenize": "src/tokenizeMdx.js"
+    }
+  ],
+  "created": "2023-01-30",
+  "disabled": false,
+  "outputChannels": []
+}

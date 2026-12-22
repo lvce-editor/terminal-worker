@@ -1,0 +1,18 @@
+{
+  "id": "builtin.language-basics-nix",
+  "name": "Language Basics Nix",
+  "description": "Provides syntax highlighting and bracket matching in Nix files.",
+  "languages": [
+    {
+      "id": "nix",
+      "extensions": [
+        ".nix"
+      ],
+      "tokenize": "src/tokenizeNix.js",
+      "configuration": "languageConfiguration.json"
+    }
+  ],
+  "created": "2024-02-25",
+  "disabled": false,
+  "outputChannels": []
+}

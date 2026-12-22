@@ -1,0 +1,17 @@
+{
+  "id": "builtin.language-basics-kotlin",
+  "name": "Language Basics Kotlin",
+  "description": "Provides syntax highlighting and bracket matching in Kotlin files.",
+  "languages": [
+    {
+      "id": "kotlin",
+      "extensions": [
+        ".kt"
+      ],
+      "tokenize": "src/tokenizeKotlin.js"
+    }
+  ],
+  "created": "2022-06-16",
+  "disabled": false,
+  "outputChannels": []
+}

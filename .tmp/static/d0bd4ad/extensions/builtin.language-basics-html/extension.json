@@ -1,0 +1,21 @@
+{
+  "id": "builtin.language-basics-html",
+  "name": "Language Basics HTML",
+  "description": "Provides syntax highlighting and bracket matching in HTML files.",
+  "languages": [
+    {
+      "id": "html",
+      "extensions": [
+        ".html"
+      ],
+      "tokenize": "src/tokenizeHtml.js",
+      "configuration": "./languageConfiguration.json"
+    }
+  ],
+  "repository": "https://github.com/lvce-editor/language-basics-html",
+  "version": "1.8.1",
+  "lastUpdated": 1787659818,
+  "created": "2022-06-16",
+  "disabled": false,
+  "outputChannels": []
+}
