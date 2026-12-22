@@ -1,0 +1,11 @@
+{
+  "name": "builtin.video-preview",
+  "version": "0.0.0-dev",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/videoPreviewMain.js",
+  "scripts": {
+    "test": "node --unhandled-rejections=warn --experimental-vm-modules ../../node_modules/jest/bin/jest.js --detectOpenHandles --forceExit",
+    "test:watch": "node --unhandled-rejections=warn --experimental-vm-modules ../../node_modules/jest/bin/jest.js --watch"
+  }
+}

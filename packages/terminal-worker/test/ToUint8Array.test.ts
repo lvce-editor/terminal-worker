@@ -7,11 +7,11 @@ test('returns uint8 arrays unchanged', () => {
 })
 
 test('encodes strings', () => {
-  expect(ToUint8Array.toUint8Array('abc')).toEqual(new Uint8Array([97, 98, 99]))
+  expect(ToUint8Array.toUint8Array('abc')).toStrictEqual(new Uint8Array([97, 98, 99]))
 })
 
 test('restores websocket payloads', () => {
-  expect(ToUint8Array.toUint8Array({ data: [97, 98, 99] })).toEqual(new Uint8Array([97, 98, 99]))
+  expect(ToUint8Array.toUint8Array({ data: [97, 98, 99] })).toStrictEqual(new Uint8Array([97, 98, 99]))
 })
 
 test('rejects unsupported payloads', () => {

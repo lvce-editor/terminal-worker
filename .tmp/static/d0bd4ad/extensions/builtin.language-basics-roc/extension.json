@@ -1,0 +1,21 @@
+{
+  "id": "builtin.language-basics-roc",
+  "name": "Language Basics Roc",
+  "description": "Provides syntax highlighting and bracket matching in Roc files.",
+  "languages": [
+    {
+      "id": "roc",
+      "extensions": [
+        ".roc"
+      ],
+      "tokenize": "src/tokenizeRoc.js",
+      "configuration": "languageConfiguration.json"
+    }
+  ],
+  "repository": "https://github.com/lvce-editor/language-basics-roc",
+  "version": "0.2.0",
+  "lastUpdated": "2026-08-17T11:07:53.000Z",
+  "created": "2026-08-15",
+  "disabled": false,
+  "outputChannels": []
+}

@@ -1,0 +1,218 @@
+{
+  "type": "dark",
+  "colors": {
+    "ActivityBarBackground": "#122738",
+    "ActivityBarActiveForeground": "rgb(255, 255, 255)",
+    "ActivityBarForeground": "rgba(255, 255, 255, 0.4)",
+
+    "BadgeBackground": "#ffc600",
+    "BadgeForeground": "#000",
+
+    "CompletionListBackground": "#15232d",
+    "CompletionListItemActiveBackground": "#193549",
+    "CompletionListItemHoverBackground": "#193549",
+    "CompletionListItemActiveForeground": "#aaaaaa",
+    "CompletionListBorder": "#15232d",
+
+    "ContextMenuBackground": "#122738",
+    "ContextMenuForeground": "rgb(255, 255, 255)",
+
+    "EditorBackGround": "",
+    "EditorScrollBarBackground": "rgba(64, 97, 121, 0.8)",
+    "EditorCursorBackground": "#ffc600",
+    "EditorSelectionBackground": "#0050a4",
+
+    "FeatureSelectedBackground": "#0d3a58",
+    "FocusOutline": "#0d3a58",
+    "InputBoxBorder": "transparent",
+
+    "LinkForeground": "#0088ff",
+
+    "HighlightBackground": "rgba(255, 114, 0, 0.4)",
+
+    "InputBoxBackground": "#193549",
+    "InputBoxForeground": "#ffc600",
+    "InputBoxPlaceholderForeground": "rgb(170, 170, 170)",
+
+    "ListActiveSelectionBackground": "#193549",
+    "ListActiveSelectionForeground": "#aaa",
+    "ListHoverBackground": "#193549",
+    "ListHoverForeground": "#aaa",
+    "ListInactiveSelectionBackground": "",
+    "ListForeground": "rgb(170, 170, 170)",
+
+    "MainBackground": "#193549",
+
+    "MenuBackground": "rgb(18, 39, 56)",
+    "MenuItemHoverBackground": "rgb(25, 53, 73)",
+
+    "PanelBackground": "#122738",
+    "PanelBorderTopColor": "#ffc600",
+    "PanelTabHoverForeground": "rgb(255, 198, 0)",
+    "PanelTabForeground": "rgb(170, 170, 170)",
+    "PanelTabActiveForeground": "rgb(255, 198, 0)",
+
+    "QuickPickBackground": "rgb(21, 35, 45)",
+    "QuickPickInputBackground": "",
+
+    "SideBarBackground": "#15232d",
+
+    "SplitButtonBackground": "#0088ff",
+    "SplitButtonHoverBackground": "#ff9d00",
+
+    "StatusBarBackground": "#15232d",
+    "StatusBarBorderTopColor": "#0d3a58",
+
+    "TabActiveForeground": "rgb(255, 255, 255)",
+    "TabForeground": "rgb(170, 170, 170)",
+    "TabActiveBackground": "rgb(25, 53, 73)",
+    "TabInactiveBackground": "",
+    "TabBorderBottom": "#ffc600",
+
+    "TabsBackground": "rgb(18, 39, 56)",
+
+    "TitleBarBackground": "rgb(25, 53, 73)",
+    "TitleBarBorderBottomColor": "",
+    "TitleBarColor": "",
+    "TitleBarColorInactive": "rgba(204, 204, 204, 0.6)",
+    "TitleBarActiveBackground": "#15232D",
+    "TitleBarForeground": "rgba(255, 255, 255, 0.2)",
+    "TitleBarForegroundActive": "rgb(255, 255, 255)",
+
+    "WidgetBackground": "#15232d",
+    "WorkbenchForeground": "rgb(197, 197, 197)",
+
+    "ExtensionDetailTabSelectedBorder": "#ffc600",
+    "ExtensionDetailTabSelectedForeground": "#ffc600"
+  },
+  "tokenColors": [
+    {
+      "name": "CssSelector",
+      "foreground": "#3AD900"
+    },
+    {
+      "name": "CssPropertyName",
+      "foreground": "#A5FF90"
+    },
+    {
+      "name": "CssPropertyValue",
+      "foreground": "#FFEE80"
+    },
+    {
+      "name": "TagName",
+      "foreground": "#9EFFFF"
+    },
+    {
+      "name": "AttributeName",
+      "foreground": "#FFC600"
+    },
+    {
+      "name": "String",
+      "foreground": "#A5FF90"
+    },
+    {
+      "name": "PunctuationString",
+      "foreground": "#92FC79"
+    },
+    {
+      "name": "JsonPropertyName",
+      "foreground": "#FFC600"
+    },
+    {
+      "name": "LanguageConstant",
+      "foreground": "#FF628C"
+    },
+    {
+      "name": "Keyword",
+      "foreground": "#FFC600"
+    },
+    {
+      "name": "Numeric",
+      "foreground": "#FF628C"
+    },
+    {
+      "name": "KeywordImport",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "Type",
+      "foreground": "#80FFBB"
+    },
+    {
+      "name": "Macro",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "KeywordControl",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "Regex",
+      "foreground": "#9EFFFF"
+    },
+    {
+      "name": "Function",
+      "foreground": "#ffc600"
+    },
+    {
+      "name": "Comment",
+      "foreground": "#0088FF"
+    },
+    {
+      "name": "YamlPropertyName",
+      "foreground": "#9EFFFF"
+    },
+    {
+      "name": "YamlPropertyValueString",
+      "foreground": "#A5FF90"
+    },
+    {
+      "name": "KeywordThis",
+      "foreground": "#FB94FF"
+    },
+    {
+      "name": "KeywordReturn",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "KeywordOperator",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "KeywordFunction",
+      "foreground": "#FB94FF"
+    },
+    {
+      "name": "MarkdownLinkName",
+      "foreground": "#A5FF90"
+    },
+    {
+      "name": "MarkdownLinkUrl",
+      "foreground": "#9EFFFF"
+    },
+    {
+      "name": "Heading",
+      "foreground": "#FFC600"
+    },
+    {
+      "name": "KeywordNew",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "CssVariableName",
+      "foreground": "#9effff"
+    },
+    {
+      "name": "KeywordAsync",
+      "foreground": "#FFC600"
+    },
+    {
+      "name": "KeywordAwait",
+      "foreground": "#FF9D00"
+    },
+    {
+      "name": "CssPseudoSelector",
+      "foreground": "#3AD900"
+    }
+  ]
+}

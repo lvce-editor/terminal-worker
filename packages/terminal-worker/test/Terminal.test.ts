@@ -159,7 +159,7 @@ test('only create reports a startup failure when resize, input and disposal over
 
   await Promise.all([
     expect(creation).rejects.toBe(failure),
-    expect(Promise.all([resize, write, dispose])).resolves.toEqual([undefined, undefined, undefined]),
+    expect(Promise.all([resize, write, dispose])).resolves.toStrictEqual([undefined, undefined, undefined]),
   ])
   expect(terminalProcessSend).not.toHaveBeenCalled()
   expect(terminalProcessInvoke).toHaveBeenCalledTimes(1)

@@ -1,0 +1,14 @@
+{
+  "id": "builtin.high-contrast-theme",
+  "name": "High Contrast Theme",
+  "colorThemes": [
+    {
+      "id": "high-contrast",
+      "label": "High Contrast",
+      "path": "color-theme.json"
+    }
+  ],
+  "created": "2022-06-16",
+  "disabled": false,
+  "outputChannels": []
+}

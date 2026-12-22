@@ -1,0 +1,18 @@
+{
+  "id": "builtin.theme-noctis-uva",
+  "name": "Noctis Uva Theme",
+  "description": "",
+  "colorThemes": [
+    {
+      "id": "noctis-uva",
+      "label": "Noctis Uva",
+      "path": "color-theme.json"
+    }
+  ],
+  "repository": "https://github.com/lvce-editor/theme-noctis-uva",
+  "version": "0.10.0",
+  "lastUpdated": 1786341476,
+  "created": "2022-10-09",
+  "disabled": false,
+  "outputChannels": []
+}

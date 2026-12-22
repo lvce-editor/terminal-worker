@@ -1,0 +1,64 @@
+[
+  {
+    "category": "explorer",
+    "description": "Controls whether the Explorer uses chevrons instead of folder icons to show expanded and collapsed folders.",
+    "heading": "Use Chevrons",
+    "id": "explorer.useChevrons",
+    "type": "boolean",
+    "value": "true"
+  },
+  {
+    "category": "explorer",
+    "description": "Controls whether the Explorer asks for confirmation before deleting files and folders.",
+    "heading": "Confirm Delete",
+    "id": "explorer.confirmdelete",
+    "type": "boolean",
+    "value": "true"
+  },
+  {
+    "category": "explorer",
+    "description": "Controls whether the Explorer asks for confirmation before pasting files and folders.",
+    "heading": "Confirm Paste",
+    "id": "explorer.confirmpaste",
+    "type": "boolean",
+    "value": "false"
+  },
+  {
+    "category": "explorer",
+    "description": "Controls whether files ignored by Git are decorated in the Explorer.",
+    "heading": "Git Ignore Decorations",
+    "id": "explorer.gitIgnoreDecorations",
+    "type": "boolean",
+    "value": "true"
+  },
+  {
+    "category": "explorer",
+    "description": "Controls whether expanded folders are preserved for the current workspace when the Explorer rebuilds and across editor restarts.",
+    "heading": "Preserve Expand State",
+    "id": "explorer.preserveExpandState",
+    "type": "boolean",
+    "value": "true"
+  },
+  {
+    "category": "explorer",
+    "description": "Controls whether source control decorations are shown in the Explorer.",
+    "heading": "Source Control Decorations",
+    "id": "explorer.sourceControlDecorations",
+    "type": "boolean",
+    "value": "true"
+  },
+  {
+    "category": "explorer",
+    "description": "Configures glob patterns for excluding files and folders from the Explorer.",
+    "heading": "Exclude",
+    "id": "files.exclude",
+    "type": "array",
+    "value": {
+      "**/.DS_Store": true,
+      "**/.git": true,
+      "**/.hg": true,
+      "**/.svn": true,
+      "**/Thumbs.db": true
+    }
+  }
+]

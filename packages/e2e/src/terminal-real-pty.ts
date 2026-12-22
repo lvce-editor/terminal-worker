@@ -25,7 +25,6 @@ export const test: Test = async ({ Command, expect, FileSystem, KeyBoard, Locato
 
   // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Layout.showPanel', 'Terminals')
-  // eslint-disable-next-line e2e/prefer-typed-api -- pinned @lvce-editor/test-with-playwright does not type this fixture call
   await Command.execute('Panel.selectIndex', 3)
 
   const terminal = Locator('.XtermTerminal')

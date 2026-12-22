@@ -1,0 +1,17 @@
+{
+  "id": "builtin.language-basics-coffeescript",
+  "name": "Language Basics Coffeescript",
+  "description": "Provides syntax highlighting and bracket matching in Coffeescript files.",
+  "languages": [
+    {
+      "id": "coffeescript",
+      "extensions": [
+        ".coffee"
+      ],
+      "tokenize": "src/tokenizeCoffeeScript.js"
+    }
+  ],
+  "created": "2022-10-05",
+  "disabled": false,
+  "outputChannels": []
+}

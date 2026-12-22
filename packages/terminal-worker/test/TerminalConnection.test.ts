@@ -182,7 +182,7 @@ test('an unexpected close notifies every lease on the connection', async () => {
     notified.push('second')
   })
   sockets[0].dispatchEvent(new Event('close'))
-  expect(notified).toEqual(['first', 'second'])
+  expect(notified).toStrictEqual(['first', 'second'])
   await first.release()
   await second.release()
 })

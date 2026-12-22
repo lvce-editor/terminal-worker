@@ -1,0 +1,41 @@
+/* ViewletPanelTabs.css */
+.PanelTabs {
+  display: flex;
+  gap: 1rem;
+  height: 100%;
+  contain: content;
+}
+
+.PanelTab {
+  cursor: pointer;
+  font-size: 11px;
+  font-family:
+    system-ui,
+    Ubuntu,
+    Droid Sans,
+    sans-serif;
+  text-transform: uppercase;
+  height: 85%;
+  line-height: 35px;
+  color: var(--PanelTabForeground);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  contain: content;
+  white-space: nowrap;
+  background: var(--PanelTabBackground, transparent);
+  border: none;
+  border-radius: var(--PanelTabBorderRadius, 0);
+  padding: var(--PanelTabPadding, 0);
+}
+
+.PanelTabSelected {
+  color: var(--PanelTabActiveForeground);
+  background: var(--PanelTabSelectedBackground, transparent);
+  border-bottom-color: rgb(231, 231, 231);
+  border-bottom: 1px solid;
+}
+
+.PanelTab:hover {
+  color: var(--PanelTabHoverForeground);
+}
