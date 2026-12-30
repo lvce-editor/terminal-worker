@@ -164,3 +164,22 @@ test('only create reports a startup failure when resize, input and disposal over
   expect(terminalProcessSend).not.toHaveBeenCalled()
   expect(terminalProcessInvoke).toHaveBeenCalledTimes(1)
 })
+
+test('handleMessage - exit disposes the old session before handleExit can reuse its id', async () => {
+  await Terminal.create(112, '/test', 'npm', ['run', 'failing'])
+  rendererInvoke.mockImplementationOnce(async (...args: unknown[]) => {
+    if (args[2] === 'handleExit') {
+      await Terminal.create(112, '/test', 'bash', ['-i'])
+    }
+  })
+
+  await Terminal.handleMessage(112, 'handleExit', { exitCode: 1, signal: 0 })
+
+  const calls = terminalProcessInvoke.mock.calls.map((call) => `${String(call[0])}:${String(call[1])}`)
+  expect(calls.indexOf('Terminal.dispose:112')).toBeGreaterThan(-1)
+  expect(calls.lastIndexOf('Terminal.create:112')).toBeGreaterThan(calls.indexOf('Terminal.dispose:112'))
+  terminalProcessSend.mockClear()
+  await Terminal.write(112, 'pwd\r')
+  expect(terminalProcessSend).toHaveBeenCalledWith('Terminal.write', 112, 'pwd\r')
+  await Terminal.dispose(112)
+})

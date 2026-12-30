@@ -34,9 +34,13 @@ const handleConnectionLost = async (id: number, session: Session): Promise<void>
   }
 }
 
+// Disposes the exited session before the renderer is told, so handleExit can start a new terminal under the same id.
 const forwardExit = async (id: number, data: unknown): Promise<void> => {
-  await RendererWorker.invoke('Viewlet.send', id, 'handleExit', data)
-  await dispose(id)
+  try {
+    await dispose(id)
+  } finally {
+    await RendererWorker.invoke('Viewlet.send', id, 'handleExit', data)
+  }
 }
 
 export const create = async (
